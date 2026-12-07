@@ -1,0 +1,66 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:'Open Sans',sans-serif;color:#22255E;overflow:hidden}
+.row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hl{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79;line-height:0.98;letter-spacing:0.005em}
+.hl .ln{display:block;white-space:nowrap}
+.w{display:inline-block}
+.acc{color:#F7873A}
+.lead{font-size:44px;font-weight:600;color:#4A4D7A}
+.tag{font-family:'Oswald',sans-serif;font-weight:700;font-size:36px;letter-spacing:0.06em;color:#2C2E79;background:#FDE6D3;padding:6px 28px;border-radius:16px}
+.card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.bar{height:12px;border-radius:6px;background:#E6E7F3}
+.dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
+.oz{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79}
+</style>
+  <div id="root" data-composition-id="approve" data-width="1080" data-height="1920">
+    <div class="row" style="top:330px"><div class="tag" id="a-tag">STEP 03</div></div>
+    <div class="row" style="top:410px"><div class="hl" id="a-hl" style="font-size:136px"><span class="ln"><span class="w" id="a-hl-w0">Approve</span> <span class="w" id="a-hl-w1">your</span></span><span class="ln"><span class="w" id="a-hl-w2">first</span> <span class="w acc" id="a-hl-w3">drafts.</span></span></div></div>
+    <div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid #2C2E79;background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
+     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-logo.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:#F7873A;background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
+     <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,#F7873A,#FFC08E);position:relative;overflow:hidden">
+       <div style="position:absolute;left:20px;bottom:22px;font-family:'Oswald';font-weight:700;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
+       <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:#2C2E79"></div></div>
+     <div class="bar" style="margin-top:16px;width:240px;height:10px"></div><div class="bar" style="margin-top:10px;width:180px;height:10px"></div>
+     <div id="a-btn" style="position:absolute;left:18px;right:18px;bottom:22px;height:64px;border-radius:32px;background:#2C2E79;color:#fff;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center"><span id="a-b1">Approve</span><span id="a-b2" style="position:absolute">✓ Approved</span></div>
+   </div></div>
+    <div class="chip" id="a-c1" style="left:90px;top:860px;flex-direction:column;align-items:flex-start;gap:2px;border-radius:22px"><span style="font-size:22px;color:#8A8CB0">First drafts</span><span>Within 5 business days</span></div>
+    <div class="chip" id="a-c2" style="left:560px;top:1080px;flex-direction:column;align-items:flex-start;gap:2px;border-radius:22px"><span style="font-size:22px;color:#8A8CB0">Nothing goes live</span><span>without your yes</span></div>
+    <div class="chip" id="a-c3" style="left:680px;top:760px"><span class="dot" style="background:#1E9E63"></span>Posted</div>
+  </div>
+  <script>
+    
+const tl = gsap.timeline({ paused: true });
+function wIn(sel, t, big) {
+  if (big) tl.fromTo(sel, { opacity: 0, scale: 1.3, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "power4.out" }, t);
+  else tl.fromTo(sel, { opacity: 0, y: 46, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, t);
+}
+function out(sel, t, d) {
+  tl.to(sel, { opacity: 0, filter: "blur(12px)", duration: d || 0.22, ease: "power2.in", stagger: 0.015 }, t);
+}
+function rise(sel, t, extra) {
+  const from = Object.assign({ opacity: 0, y: 90, scale: 0.94 }, extra || {});
+  const to = { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" };
+  if ("rotation" in from) to.rotation = 0;
+  if ("x" in from) to.x = 0;
+  tl.fromTo(sel, from, to, t);
+}
+function pop(sel, t) { tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)" }, t); }
+function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
+
+    pop("#a-tag", 0.1);
+    wIn("#a-hl-w0", 0.77, false);
+    wIn("#a-hl-w1", 1.34, false);
+    wIn("#a-hl-w2", 1.65, false);
+    wIn("#a-hl-w3", 2.22, false);
+    rise("#a-phone", 1.34); tl.set("#a-b2", { opacity: 0 }, 0);
+    tl.fromTo("#a-c1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 3.67);
+    tl.fromTo("#a-c2", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 5.37);
+    press("#a-btn", 7.5); tl.to("#a-btn", { backgroundColor: "#1E9E63", duration: 0.15 }, 7.54); tl.to("#a-b1", { opacity: 0, duration: 0.1 }, 7.54); tl.fromTo("#a-b2", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 7.6);
+    tl.to("#a-stat", { color: "#1E9E63", backgroundColor: "#E5F5EC", duration: 0.2 }, 7.6); pop("#a-c3", 7.68);
+    out("#a-tag, #a-hl .w, #a-c1, #a-c2, #a-c3", 7.9, 0.18); tl.to("#a-phone", { opacity: 0, y: 60, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 7.9);
+    window.__timelines["approve"] = tl;
+  </script>
+</template>
