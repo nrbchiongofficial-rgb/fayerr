@@ -111,3 +111,48 @@ Each one ends with a reason to visit the profile or the pricing page.
 - Leave about a second of silence at the start and the end.
 - Land the first line clearly. It's the hook and decides whether people keep watching.
 - Say "AweVirtual" the same way every time.
+
+---
+
+## 5. Service reels: one per service (about 30 seconds each)
+
+Use these after the hero reel. Each one sells one service and sends people to that service's plans. Every fact is from the website.
+
+### A. Social Media Management · "From $349/mo"
+
+| Time | On screen | Voiceover |
+| --- | --- | --- |
+| 0:00 to 0:03 | Your posts. **Posted.** | Your business, posting every week, without you doing the posting. |
+| 0:03 to 0:10 | Up to **3 platforms** | Consistent, on-brand posts on up to three platforms. You choose: Instagram, Facebook, TikTok, LinkedIn or Google Business Profile. |
+| 0:10 to 0:17 | Graphics · Captions · **Monthly report** | We make the graphics, write the captions, and send you a report every month. |
+| 0:17 to 0:22 | Ads? **On request.** | Want to run ads? We'll set them up and optimize them on any plan. |
+| 0:22 to 0:30 | From **$349/mo** · See social plans | Plans start at three forty-nine a month, month-to-month, and nothing posts without your yes. See social plans: link in bio. |
+
+### B. Websites · "From $247 to build"
+
+| Time | On screen | Voiceover |
+| --- | --- | --- |
+| 0:00 to 0:03 | Your site, **handled.** | Your website, handled. |
+| 0:03 to 0:09 | **Fast. Mobile-first.** | We build fast, mobile-first sites, and keep caring for them after launch. |
+| 0:09 to 0:18 | Email a change → **Preview link** → You approve | Need a change? Just email us. You'll get a preview link, and nothing goes live until you approve it. |
+| 0:18 to 0:23 | Your domain. **Your name.** | Your domain stays in your name. No lock-in. |
+| 0:23 to 0:30 | From **$247** to build · See website plans | Builds start at two forty-seven. See website plans: link in bio. |
+
+### C. Unlimited Design · "$497/mo"
+
+| Time | On screen | Voiceover |
+| --- | --- | --- |
+| 0:00 to 0:03 | **Unlimited** design. | What if you never had to hunt for a designer again? |
+| 0:03 to 0:10 | Logos · Flyers · Ads · Menus · **Reels** | Logos, flyers, ads, social graphics, menus, even Reels. |
+| 0:10 to 0:18 | Unlimited requests · **2 at a time** | With Unlimited Design, send as many requests as you like. We work on two at a time. |
+| 0:18 to 0:23 | Ready in **2 to 3 business days** | Each one is ready in two to three business days. |
+| 0:23 to 0:30 | **$497/mo** · See Unlimited Design | Four ninety-seven a month, month-to-month. See Unlimited Design: link in bio. |
+
+**Read prices the way people say them out loud:** "three forty-nine a month", "two forty-seven", "four ninety-seven". The screen shows the exact figures.
+
+### Visual direction for these reels (matched to the website)
+- **Headlines:** heavy, condensed, uppercase, like the site's "SOCIAL MEDIA MANAGEMENT" (Oswald Bold or a similar condensed face), in navy with one orange word ("YOUR SITE, **HANDLED**").
+- **Body text:** a clean sans serif, like the site's.
+- **Backgrounds:** soft cream-to-lavender gradients, as on the site's service cards.
+- **On-screen elements:** recreate the site's own illustrations so the reels and the website read as one brand. A phone with stacked posts and "Posted" / "Monthly report" chips, a browser window at `yourbusiness.com`, a design file at `design-pack/flyer.pdf`.
+- **Accents:** small round orange tiles, as on the site's icons.
