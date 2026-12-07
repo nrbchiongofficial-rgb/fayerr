@@ -51,7 +51,6 @@ Each one ends with a reason to visit the profile or the pricing page.
 **Getting people from the post to the site**
 - Pin three posts to the profile: the hero reel (#1), the plans carousel (#2) and a client project (#8).
 - Say the web address out loud and show it on screen: "awevirtual.com". It's short and easy to remember, so people can type it in.
-- Add a link sticker to `awevirtual.com/pricing` on every Story, so people can tap through.
 - Recommended: add `awevirtual.com` to the Instagram bio as well. It takes a minute and gives every post a place to send people.
 - Stories: every Reel gets a Story repost with a link sticker to `/pricing`.
 - Post on Instagram, Facebook and TikTok, plus LinkedIn for #2, #3 and #9, which speak to business owners.
