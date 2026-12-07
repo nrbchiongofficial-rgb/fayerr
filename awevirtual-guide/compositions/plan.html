@@ -1,0 +1,89 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:'Poppins',sans-serif;color:#22255E;overflow:hidden}
+.row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hl{font-family:'Poppins',sans-serif;font-weight:800;color:#181A44;line-height:1.04;letter-spacing:-0.04em}
+.hl .ln{display:block;white-space:nowrap}
+.w{display:inline-block}
+.acc{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.hl.acc .w{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.lead{font-family:'Poppins',sans-serif;font-size:44px;font-weight:500;color:#4B4D6E}
+.tag{font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.08em;color:#fff;background:#2C2E79;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
+.card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.bar{height:12px;border-radius:6px;background:#E6E7F3}
+.dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
+.oz{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-0.02em;color:#181A44}
+.cursor{position:absolute;left:0;top:0;z-index:50;filter:drop-shadow(0 8px 10px rgba(24,26,68,.3))}
+</style>
+  <div id="root" data-composition-id="plan" data-width="1080" data-height="1920">
+    <div class="row" style="top:326px"><div class="tag" id="p-tag">STEP 01</div></div>
+    <div class="row" style="top:410px"><div class="hl" id="p-hl" style="font-size:111px"><span class="ln"><span class="w" id="p-hl-w0">Pick</span> <span class="w" id="p-hl-w1">a</span> <span class="w acc" id="p-hl-w2">plan.</span></span></div></div>
+    <div class="card" id="p-c0" style="left:150px;top:640px;width:780px;height:152px;display:flex;align-items:center;gap:26px;padding:0 30px">
+      <div style="width:92px;height:92px;border-radius:24px;background:#FDEBDD;display:flex;align-items:center;justify-content:center;flex:none"><svg width="46" height="46" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#2C2E79" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#2C2E79" stroke-width="2"/><circle cx="16.6" cy="7.4" r="1.2" fill="#2C2E79"/></svg></div>
+      <div style="text-align:left"><div class="oz" style="font-size:38px;line-height:1.05">Social media management</div>
+      <div id="p-pr0" style="font-size:28px;font-weight:600;color:#5A5D88;margin-top:6px;transform-origin:left center">From <b style="font-size:40px;color:#2C2E79;font-weight:800">$349</b>/mo</div></div>
+      <div id="p-ring0" style="position:absolute;inset:-5px;border-radius:32px;border:4px solid #F7873A"></div></div>
+    <div class="card" id="p-c1" style="left:150px;top:816px;width:780px;height:152px;display:flex;align-items:center;gap:26px;padding:0 30px">
+      <div style="width:92px;height:92px;border-radius:24px;background:#E9E9F7;display:flex;align-items:center;justify-content:center;flex:none"><svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3" fill="none" stroke="#2C2E79" stroke-width="2"/><path d="M3 9h18" stroke="#2C2E79" stroke-width="2"/><circle cx="6.5" cy="6.8" r=".9" fill="#2C2E79"/></svg></div>
+      <div style="text-align:left"><div class="oz" style="font-size:38px;line-height:1.05">Websites</div>
+      <div id="p-pr1" style="font-size:28px;font-weight:600;color:#5A5D88;margin-top:6px;transform-origin:left center">From <b style="font-size:40px;color:#2C2E79;font-weight:800">$247</b> to build</div></div>
+      <div id="p-ring1" style="position:absolute;inset:-5px;border-radius:32px;border:4px solid #F7873A"></div></div>
+    <div class="card" id="p-c2" style="left:150px;top:992px;width:780px;height:152px;display:flex;align-items:center;gap:26px;padding:0 30px">
+      <div style="width:92px;height:92px;border-radius:24px;background:#FDF1D6;display:flex;align-items:center;justify-content:center;flex:none"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M5 19l2.5-7.5L15 4l5 5-7.5 7.5Z" fill="none" stroke="#2C2E79" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13" r="1.8" fill="#2C2E79"/></svg></div>
+      <div style="text-align:left"><div class="oz" style="font-size:38px;line-height:1.05">Unlimited design</div>
+      <div id="p-pr2" style="font-size:28px;font-weight:600;color:#5A5D88;margin-top:6px;transform-origin:left center"> <b style="font-size:40px;color:#2C2E79;font-weight:800">$497</b>/mo</div></div>
+      <div id="p-ring2" style="position:absolute;inset:-5px;border-radius:32px;border:4px solid #F7873A"></div></div>
+    <svg class="cursor" id="p-cur" width="64" height="64" viewBox="0 0 24 24"><path d="M4 2.5 L4 19.5 L8.6 15.4 L11.6 22 L14.6 20.6 L11.7 14.2 L18 14.2 Z" fill="#fff" stroke="#181A44" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <div class="row" style="top:1180px"><div id="p-nosale" class="chip" style="position:relative;background:#2C2E79;color:#fff;font-family:'Poppins';font-size:40px;letter-spacing:.04em;padding:14px 34px">
+    <svg width="40" height="40" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z" fill="#fff"/><path d="M3 3l18 18" stroke="#F7873A" stroke-width="2.6" stroke-linecap="round"/></svg>NO SALES CALLS</div></div>
+  </div>
+  <script>
+    
+const tl = gsap.timeline({ paused: true });
+function wIn(sel, t, big) {
+  if (big) tl.fromTo(sel, { opacity: 0, scale: 1.3, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "power4.out" }, t);
+  else tl.fromTo(sel, { opacity: 0, y: 46, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, t);
+}
+function out(sel, t, d) {
+  tl.to(sel, { opacity: 0, filter: "blur(12px)", duration: d || 0.22, ease: "power2.in", stagger: 0.015 }, t);
+}
+function rise(sel, t, extra) {
+  const from = Object.assign({ opacity: 0, y: 90, scale: 0.94 }, extra || {});
+  const to = { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" };
+  if ("rotation" in from) to.rotation = 0;
+  if ("x" in from) to.x = 0;
+  tl.fromTo(sel, from, to, t);
+}
+function pop(sel, t) { tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)" }, t); }
+function cur(id, moves) {
+  const c = "#" + id;
+  tl.set(c, { x: moves[0][1] + 260, y: moves[0][2] + 380, opacity: 0, transformOrigin: "0 0" }, 0);
+  moves.forEach(([t, x, y, d, click]) => {
+    tl.to(c, { opacity: 1, duration: 0.15 }, t);
+    tl.to(c, { x: x, y: y, duration: d, ease: "power3.inOut" }, t);
+    if (click) { tl.to(c, { scale: 0.8, duration: 0.07, ease: "power2.in" }, t + d); tl.to(c, { scale: 1, duration: 0.2, ease: "power2.out" }, t + d + 0.07); }
+  });
+}
+function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
+
+    pop("#p-tag", 0.1);
+    wIn("#p-hl-w0", 1.18, false);
+    wIn("#p-hl-w1", 1.55, false);
+    wIn("#p-hl-w2", 1.64, false);
+    tl.fromTo("#p-c0", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 2.19);
+    tl.set("#p-ring0", { opacity: 0 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.03);
+    tl.set("#p-ring1", { opacity: 0 }, 0);
+    tl.fromTo("#p-c2", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.78);
+    tl.set("#p-ring2", { opacity: 0 }, 0);
+    cur("p-cur", [[4.08, 760, 1060, 0.4, true], [7.68, 700, 1215, 0.35, true], [8.4, 860, 1330, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 9.2);
+    tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, 4.63);
+    tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, 5.74);
+    tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "#F7873A", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, 6.12);
+    pop("#p-nosale", 8.03);
+    out("#p-tag, #p-hl .w, #p-nosale", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);
+    window.__timelines["plan"] = tl;
+  </script>
+</template>

@@ -1,0 +1,161 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:'Poppins',sans-serif;color:#22255E;overflow:hidden}
+.row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hl{font-family:'Poppins',sans-serif;font-weight:800;color:#181A44;line-height:1.04;letter-spacing:-0.04em}
+.hl .ln{display:block;white-space:nowrap}
+.w{display:inline-block}
+.acc{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.hl.acc .w{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.lead{font-family:'Poppins',sans-serif;font-size:44px;font-weight:500;color:#4B4D6E}
+.tag{font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.08em;color:#fff;background:#2C2E79;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
+.card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.bar{height:12px;border-radius:6px;background:#E6E7F3}
+.dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
+.oz{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-0.02em;color:#181A44}
+.cursor{position:absolute;left:0;top:0;z-index:50;filter:drop-shadow(0 8px 10px rgba(24,26,68,.3))}
+</style>
+  <div id="root" data-composition-id="payoff" data-width="1080" data-height="1920">
+    <div class="row" style="top:360px"><div class="hl" id="o-hl" style="font-size:126px"><span class="ln"><span class="w" id="o-hl-w0">That's</span> <span class="w acc" id="o-hl-w1">it.</span></span></div></div>
+    <div id="o-cf0" style="position:absolute;left:531px;top:431px;width:18px;height:18px;border-radius:50%;background:#2C2E79"></div>
+    <div id="o-cf1" style="position:absolute;left:530px;top:430px;width:20px;height:11px;border-radius:3px;background:#F7873A"></div>
+    <div id="o-cf2" style="position:absolute;left:531.5px;top:431.5px;width:17px;height:9px;border-radius:3px;background:#8C90E8"></div>
+    <div id="o-cf3" style="position:absolute;left:529.5px;top:429.5px;width:21px;height:21px;border-radius:50%;background:#FFB97F"></div>
+    <div id="o-cf4" style="position:absolute;left:531.5px;top:431.5px;width:17px;height:9px;border-radius:3px;background:#575CD6"></div>
+    <div id="o-cf5" style="position:absolute;left:530px;top:430px;width:20px;height:11px;border-radius:3px;background:#2C2E79"></div>
+    <div id="o-cf6" style="position:absolute;left:533px;top:433px;width:14px;height:14px;border-radius:50%;background:#F7873A"></div>
+    <div id="o-cf7" style="position:absolute;left:533px;top:433px;width:14px;height:8px;border-radius:3px;background:#8C90E8"></div>
+    <div id="o-cf8" style="position:absolute;left:532.5px;top:432.5px;width:15px;height:8px;border-radius:3px;background:#FFB97F"></div>
+    <div id="o-cf9" style="position:absolute;left:527.5px;top:427.5px;width:25px;height:25px;border-radius:50%;background:#575CD6"></div>
+    <div id="o-cf10" style="position:absolute;left:527.5px;top:427.5px;width:25px;height:14px;border-radius:3px;background:#2C2E79"></div>
+    <div id="o-cf11" style="position:absolute;left:527.5px;top:427.5px;width:25px;height:14px;border-radius:3px;background:#F7873A"></div>
+    <div id="o-cf12" style="position:absolute;left:530.5px;top:430.5px;width:19px;height:19px;border-radius:50%;background:#8C90E8"></div>
+    <div id="o-cf13" style="position:absolute;left:527.5px;top:427.5px;width:25px;height:14px;border-radius:3px;background:#FFB97F"></div>
+    <div id="o-cf14" style="position:absolute;left:533px;top:433px;width:14px;height:8px;border-radius:3px;background:#575CD6"></div>
+    <div id="o-cf15" style="position:absolute;left:529px;top:429px;width:22px;height:22px;border-radius:50%;background:#2C2E79"></div>
+    <div id="o-cf16" style="position:absolute;left:527.5px;top:427.5px;width:25px;height:14px;border-radius:3px;background:#F7873A"></div>
+    <div id="o-cf17" style="position:absolute;left:530px;top:430px;width:20px;height:11px;border-radius:3px;background:#8C90E8"></div>
+    <div id="o-cf18" style="position:absolute;left:528px;top:428px;width:24px;height:24px;border-radius:50%;background:#FFB97F"></div>
+    <div id="o-cf19" style="position:absolute;left:530.5px;top:430.5px;width:19px;height:10px;border-radius:3px;background:#575CD6"></div>
+    <div id="o-cf20" style="position:absolute;left:532px;top:432px;width:16px;height:9px;border-radius:3px;background:#2C2E79"></div>
+    <div id="o-cf21" style="position:absolute;left:532.5px;top:432.5px;width:15px;height:15px;border-radius:50%;background:#F7873A"></div>
+    <div id="o-cf22" style="position:absolute;left:529.5px;top:429.5px;width:21px;height:12px;border-radius:3px;background:#8C90E8"></div>
+    <div id="o-cf23" style="position:absolute;left:530px;top:430px;width:20px;height:11px;border-radius:3px;background:#FFB97F"></div>
+    <div id="o-cf24" style="position:absolute;left:527px;top:427px;width:26px;height:26px;border-radius:50%;background:#575CD6"></div>
+    <div id="o-cf25" style="position:absolute;left:532px;top:432px;width:16px;height:9px;border-radius:3px;background:#2C2E79"></div>
+    <div id="o-cf26" style="position:absolute;left:528px;top:428px;width:24px;height:13px;border-radius:3px;background:#F7873A"></div>
+    <div id="o-cf27" style="position:absolute;left:530px;top:430px;width:20px;height:20px;border-radius:50%;background:#8C90E8"></div>
+    <div id="o-g0" style="position:absolute;left:0;top:0">
+<div id="o-ph" style="position:absolute;left:140px;top:720px;width:230px;height:400px;border-radius:40px;border:12px solid #2C2E79;background:#fff;padding:16px 14px;box-shadow:0 40px 60px -30px rgba(44,46,121,.55)">
+  <div style="display:flex;align-items:center;gap:8px;margin:0px 0 8px"><span class="dot" style="background:#F7873A;width:14px;height:14px"></span><span class="bar" style="width:90px;height:8px"></span></div>
+  <div style="height:118px;border-radius:12px;background:linear-gradient(135deg,#F7873A,#FFC08E)"></div>
+  <div style="display:flex;gap:6px;margin-top:8px"><span class="dot" style="background:#F2546B;width:11px;height:11px"></span><span class="dot" style="border:1.5px solid #C9CBE3;width:11px;height:11px"></span><span class="dot" style="border:1.5px solid #C9CBE3;width:11px;height:11px"></span></div><div style="display:flex;align-items:center;gap:8px;margin:14px 0 8px"><span class="dot" style="background:#F7873A;width:14px;height:14px"></span><span class="bar" style="width:90px;height:8px"></span></div>
+  <div style="height:118px;border-radius:12px;background:linear-gradient(135deg,#3A3E96,#6E72D8)"></div>
+  <div style="display:flex;gap:6px;margin-top:8px"><span class="dot" style="background:#F2546B;width:11px;height:11px"></span><span class="dot" style="border:1.5px solid #C9CBE3;width:11px;height:11px"></span><span class="dot" style="border:1.5px solid #C9CBE3;width:11px;height:11px"></span></div>
+</div></div>
+    <div id="o-g1" style="position:absolute;left:0;top:0">
+<div id="o-fl" class="card" style="left:390px;top:650px;width:300px;height:330px;border-radius:18px;overflow:hidden">
+  <div style="height:40px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:14px;color:#6A6D96;padding:2px 10px;font-weight:600">design-pack/flyer.pdf</div></div>
+  <div style="margin:16px;height:250px;border-radius:12px;background:#2C2E79;position:relative;overflow:hidden">
+    <div style="position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:#F7873A"></div>
+    <div style="position:absolute;left:18px;top:60px;font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:44px;line-height:.95;color:#fff">NOW<br>OPEN</div>
+    <div style="position:absolute;left:18px;top:170px;width:120px;height:8px;border-radius:4px;background:rgba(255,255,255,.5)"></div>
+    <div style="position:absolute;left:18px;top:186px;width:90px;height:8px;border-radius:4px;background:rgba(255,255,255,.35)"></div>
+    <div style="position:absolute;left:18px;top:208px;width:90px;height:24px;border-radius:12px;background:#F7873A"></div>
+  </div>
+</div></div>
+    <div id="o-g2" style="position:absolute;left:0;top:0">
+<div id="o-br" class="card" style="left:600px;top:910px;width:380px;height:260px;border-radius:18px;overflow:hidden">
+  <div style="height:40px;display:flex;align-items:center;gap:12px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:15px;color:#6A6D96;padding:2px 12px;font-weight:600">yourbusiness.com</div></div>
+  <div style="position:absolute;left:18px;top:56px;width:16px;height:16px;border-radius:4px;background:#F7873A"></div>
+  <div style="position:absolute;left:18px;top:92px;font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:30px;line-height:1;color:#2C2E79">YOUR SITE,<br><span style="color:#F7873A">HANDLED</span></div>
+  <div class="bar" style="position:absolute;left:18px;top:168px;width:120px;height:7px"></div><div class="bar" style="position:absolute;left:18px;top:182px;width:80px;height:7px"></div>
+  <div style="position:absolute;left:18px;top:204px;width:84px;height:22px;border-radius:11px;background:#F7873A"></div>
+  <div style="position:absolute;left:200px;top:86px;width:160px;height:140px;border-radius:10px;background:#fff;box-shadow:0 14px 28px -12px rgba(44,46,121,.35);display:flex;align-items:flex-end;gap:8px;padding:12px">
+    <div style="flex:1;height:50px;border-radius:3px;background:#FDE8D6"></div><div style="flex:1;height:70px;border-radius:3px;background:#FDE8D6"></div><div style="flex:1;height:58px;border-radius:3px;background:#FDE8D6"></div><div style="flex:1;height:100px;border-radius:3px;background:#F7873A"></div><div style="flex:1;height:62px;border-radius:3px;background:#FDE8D6"></div></div>
+</div></div>
+    <div id="o-l0" class="oz" style="position:absolute;left:147px;width:210px;top:1240px;text-align:center;font-size:32px;line-height:1.05">Consistent<br>posts</div>
+    <div class="chip" id="o-s0" style="left:222px;top:830px;font-size:26px;padding:10px 20px"><span class="dot" style="background:#1E9E63;width:14px;height:14px"></span>Posted</div>
+    <div id="o-l1" class="oz" style="position:absolute;left:377px;width:210px;top:1240px;text-align:center;font-size:32px;line-height:1.05">Fresh<br>designs</div>
+    <div class="chip" id="o-s1" style="left:452px;top:830px;font-size:26px;padding:10px 20px"><span class="dot" style="background:#1E9E63;width:14px;height:14px"></span>Ready</div>
+    <div id="o-l2" class="oz" style="position:absolute;left:666px;width:210px;top:1240px;text-align:center;font-size:32px;line-height:1.05">A site that's<br>cared for</div>
+    <div class="chip" id="o-s2" style="left:741px;top:1060px;font-size:26px;padding:10px 20px"><span class="dot" style="background:#1E9E63;width:14px;height:14px"></span>Updated</div>
+    <div class="row" style="top:560px"><div class="hl" id="o-hl2" style="font-size:49px"><span class="ln"><span class="w" id="o-hl2-w2">While</span> <span class="w" id="o-hl2-w3">you</span> <span class="w" id="o-hl2-w4">run</span> <span class="w" id="o-hl2-w5">your</span> <span class="w acc" id="o-hl2-w6">business.</span></span></div></div>
+  </div>
+  <script>
+    
+const tl = gsap.timeline({ paused: true });
+function wIn(sel, t, big) {
+  if (big) tl.fromTo(sel, { opacity: 0, scale: 1.3, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "power4.out" }, t);
+  else tl.fromTo(sel, { opacity: 0, y: 46, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, t);
+}
+function out(sel, t, d) {
+  tl.to(sel, { opacity: 0, filter: "blur(12px)", duration: d || 0.22, ease: "power2.in", stagger: 0.015 }, t);
+}
+function rise(sel, t, extra) {
+  const from = Object.assign({ opacity: 0, y: 90, scale: 0.94 }, extra || {});
+  const to = { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" };
+  if ("rotation" in from) to.rotation = 0;
+  if ("x" in from) to.x = 0;
+  tl.fromTo(sel, from, to, t);
+}
+function pop(sel, t) { tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)" }, t); }
+function cur(id, moves) {
+  const c = "#" + id;
+  tl.set(c, { x: moves[0][1] + 260, y: moves[0][2] + 380, opacity: 0, transformOrigin: "0 0" }, 0);
+  moves.forEach(([t, x, y, d, click]) => {
+    tl.to(c, { opacity: 1, duration: 0.15 }, t);
+    tl.to(c, { x: x, y: y, duration: d, ease: "power3.inOut" }, t);
+    if (click) { tl.to(c, { scale: 0.8, duration: 0.07, ease: "power2.in" }, t + d); tl.to(c, { scale: 1, duration: 0.2, ease: "power2.out" }, t + d + 0.07); }
+  });
+}
+function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
+
+    wIn("#o-hl-w0", 0.07, true);
+    wIn("#o-hl-w1", 0.39, true);
+    tl.fromTo("#o-cf0", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 363, y: 0, rotation: -246, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf0", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf1", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 311, y: 130, rotation: -18, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf1", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf2", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 258, y: 138, rotation: 115, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf2", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf3", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 258, y: 179, rotation: 176, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf3", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf4", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 131, y: 168, rotation: 127, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf4", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf5", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 106, y: 306, rotation: -143, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf5", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf6", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 63, y: 377, rotation: -166, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf6", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf7", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -77, y: 353, rotation: -63, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf7", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf8", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -182, y: 273, rotation: 60, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf8", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf9", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -217, y: 191, rotation: -260, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf9", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf10", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -371, y: 241, rotation: -115, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf10", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf11", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -386, y: 222, rotation: 125, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf11", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf12", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -471, y: 56, rotation: -132, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf12", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf13", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -227, y: 7, rotation: 179, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf13", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf14", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -497, y: -42, rotation: 90, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf14", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf15", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -346, y: -155, rotation: 5, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf15", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf16", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -273, y: -186, rotation: 269, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf16", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf17", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -334, y: -275, rotation: -148, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf17", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf18", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -145, y: -150, rotation: -211, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf18", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf19", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -133, y: -299, rotation: -15, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf19", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf20", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: -65, y: -268, rotation: 39, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf20", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf21", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 85, y: -407, rotation: 259, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf21", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf22", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 233, y: -324, rotation: -70, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf22", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf23", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 277, y: -260, rotation: -105, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf23", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf24", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 224, y: -163, rotation: 37, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf24", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf25", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 246, y: -83, rotation: 249, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf25", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf26", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 303, y: -60, rotation: -74, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf26", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.fromTo("#o-cf27", { opacity: 0, x: 0, y: 0, rotation: 0, scale: 0.4 }, { opacity: 1, x: 374, y: 12, rotation: -145, scale: 1, duration: 0.9, ease: "expo.out" }, 0.44); tl.to("#o-cf27", { y: "+=180", opacity: 0, duration: 0.7, ease: "power2.in" }, 1.34);
+    tl.set("#o-ph", { x: -3, y: 70, scale: 0.78 }, 0); tl.set("#o-fl", { x: -58, y: 175, scale: 0.78 }, 0); tl.set("#o-br", { x: -19, y: -50, scale: 0.78 }, 0);
+    tl.fromTo("#o-g0", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 0.95);
+    wIn("#o-l0", 1.05); pop("#o-s0", 1.2999999999999998);
+    tl.fromTo("#o-g1", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 2.2);
+    wIn("#o-l1", 2.3000000000000003); pop("#o-s1", 2.5500000000000003);
+    tl.fromTo("#o-g2", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 3.28);
+    wIn("#o-l2", 3.38); pop("#o-s2", 3.63);
+    wIn("#o-hl2-w2", 5.43, false);
+    wIn("#o-hl2-w3", 5.48, false);
+    wIn("#o-hl2-w4", 5.6, false);
+    wIn("#o-hl2-w5", 5.71, false);
+    wIn("#o-hl2-w6", 5.88, false);
+    out("#o-hl .w, #o-hl2 .w, #o-l0, #o-l1, #o-l2, #o-s0, #o-s1, #o-s2", 6.05, 0.2); tl.to("#o-g0, #o-g1, #o-g2", { opacity: 0, y: 60, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 6.05);
+    window.__timelines["payoff"] = tl;
+  </script>
+</template>

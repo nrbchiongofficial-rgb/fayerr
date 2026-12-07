@@ -1,0 +1,79 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:'Poppins',sans-serif;color:#22255E;overflow:hidden}
+.row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hl{font-family:'Poppins',sans-serif;font-weight:800;color:#181A44;line-height:1.04;letter-spacing:-0.04em}
+.hl .ln{display:block;white-space:nowrap}
+.w{display:inline-block}
+.acc{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.hl.acc .w{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+.lead{font-family:'Poppins',sans-serif;font-size:44px;font-weight:500;color:#4B4D6E}
+.tag{font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.08em;color:#fff;background:#2C2E79;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
+.card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.bar{height:12px;border-radius:6px;background:#E6E7F3}
+.dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
+.oz{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-0.02em;color:#181A44}
+.cursor{position:absolute;left:0;top:0;z-index:50;filter:drop-shadow(0 8px 10px rgba(24,26,68,.3))}
+</style>
+  <div id="root" data-composition-id="approve" data-width="1080" data-height="1920">
+    <div class="row" style="top:326px"><div class="tag" id="a-tag">STEP 03</div></div>
+    <div class="row" style="top:410px"><div class="hl" id="a-hl" style="font-size:101px"><span class="ln"><span class="w" id="a-hl-w0">Approve</span> <span class="w" id="a-hl-w1">your</span></span><span class="ln"><span class="w" id="a-hl-w2">first</span> <span class="w acc" id="a-hl-w3">drafts.</span></span></div></div>
+    <div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid #2C2E79;background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
+     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-logo.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:#F7873A;background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
+     <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,#F7873A,#FFC08E);position:relative;overflow:hidden">
+       <div style="position:absolute;left:20px;bottom:22px;font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
+       <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:#2C2E79"></div></div>
+     <div class="bar" style="margin-top:16px;width:240px;height:10px"></div><div class="bar" style="margin-top:10px;width:180px;height:10px"></div>
+     <div id="a-btn" style="position:absolute;left:18px;right:18px;bottom:22px;height:64px;border-radius:32px;background:#2C2E79;color:#fff;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center"><span id="a-b1">Approve</span><span id="a-b2" style="position:absolute">✓ Approved</span></div>
+   </div></div>
+    <div class="chip" id="a-c1" style="left:90px;top:860px;flex-direction:column;align-items:flex-start;gap:2px;border-radius:22px"><span style="font-size:22px;color:#8A8CB0">First drafts</span><span>Within 5 business days</span></div>
+    <div class="chip" id="a-c2" style="left:560px;top:1080px;flex-direction:column;align-items:flex-start;gap:2px;border-radius:22px"><span style="font-size:22px;color:#8A8CB0">Nothing goes live</span><span>without your yes</span></div>
+    <div class="chip" id="a-c3" style="left:680px;top:760px"><span class="dot" style="background:#1E9E63"></span>Posted</div>
+    <svg class="cursor" id="a-cur" width="64" height="64" viewBox="0 0 24 24"><path d="M4 2.5 L4 19.5 L8.6 15.4 L11.6 22 L14.6 20.6 L11.7 14.2 L18 14.2 Z" fill="#fff" stroke="#181A44" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  </div>
+  <script>
+    
+const tl = gsap.timeline({ paused: true });
+function wIn(sel, t, big) {
+  if (big) tl.fromTo(sel, { opacity: 0, scale: 1.3, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "power4.out" }, t);
+  else tl.fromTo(sel, { opacity: 0, y: 46, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, t);
+}
+function out(sel, t, d) {
+  tl.to(sel, { opacity: 0, filter: "blur(12px)", duration: d || 0.22, ease: "power2.in", stagger: 0.015 }, t);
+}
+function rise(sel, t, extra) {
+  const from = Object.assign({ opacity: 0, y: 90, scale: 0.94 }, extra || {});
+  const to = { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" };
+  if ("rotation" in from) to.rotation = 0;
+  if ("x" in from) to.x = 0;
+  tl.fromTo(sel, from, to, t);
+}
+function pop(sel, t) { tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)" }, t); }
+function cur(id, moves) {
+  const c = "#" + id;
+  tl.set(c, { x: moves[0][1] + 260, y: moves[0][2] + 380, opacity: 0, transformOrigin: "0 0" }, 0);
+  moves.forEach(([t, x, y, d, click]) => {
+    tl.to(c, { opacity: 1, duration: 0.15 }, t);
+    tl.to(c, { x: x, y: y, duration: d, ease: "power3.inOut" }, t);
+    if (click) { tl.to(c, { scale: 0.8, duration: 0.07, ease: "power2.in" }, t + d); tl.to(c, { scale: 1, duration: 0.2, ease: "power2.out" }, t + d + 0.07); }
+  });
+}
+function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
+
+    pop("#a-tag", 0.1);
+    wIn("#a-hl-w0", 0.77, false);
+    wIn("#a-hl-w1", 1.34, false);
+    wIn("#a-hl-w2", 1.65, false);
+    wIn("#a-hl-w3", 2.22, false);
+    rise("#a-phone", 1.34); tl.set("#a-b2", { opacity: 0 }, 0);
+    tl.fromTo("#a-c1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 3.67);
+    tl.fromTo("#a-c2", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 5.37);
+    cur("a-cur", [[6.75, 560, 1205, 0.68, true]]); tl.to("#a-cur", { opacity: 0, duration: 0.15 }, 7.9);
+    press("#a-btn", 7.5); tl.to("#a-btn", { backgroundColor: "#1E9E63", duration: 0.15 }, 7.54); tl.to("#a-b1", { opacity: 0, duration: 0.1 }, 7.54); tl.fromTo("#a-b2", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 7.6);
+    tl.to("#a-stat", { color: "#1E9E63", backgroundColor: "#E5F5EC", duration: 0.2 }, 7.6); pop("#a-c3", 7.68);
+    out("#a-tag, #a-hl .w, #a-c1, #a-c2, #a-c3", 7.9, 0.18); tl.to("#a-phone", { opacity: 0, y: 60, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 7.9);
+    window.__timelines["approve"] = tl;
+  </script>
+</template>
