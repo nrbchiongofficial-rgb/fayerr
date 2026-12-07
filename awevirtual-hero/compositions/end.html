@@ -18,12 +18,11 @@
   <div id="root" data-composition-id="end" data-width="1080" data-height="1920">
     <div class="row" style="top:470px"><img id="e-logo" src="assets/av-logo.png" style="width:300px"/></div>
     <div class="row" style="top:690px"><div class="lead" id="e-lead"><span class="w" id="e-lead-w0">See</span> <span class="w" id="e-lead-w1">every</span> <span class="w" id="e-lead-w2">plan</span> <span class="w" id="e-lead-w3">at</span></div></div>
-    <div class="row" style="top:760px"><div id="e-url" style="font-family:'Oswald';font-weight:700;font-size:126px;letter-spacing:0.01em;color:#2C2E79;line-height:1">awevirtual<span style="color:#F7873A">.com</span></div>
-    <div id="e-ul" style="margin-top:14px;width:640px;height:10px;border-radius:5px;background:#F7873A;transform-origin:left center"></div></div>
-    <div class="row" style="top:1010px"><div id="e-save" class="chip" style="position:relative;font-size:32px;padding:16px 32px;gap:16px">
+    <div class="row" style="top:760px"><div id="e-url" style="font-family:'Oswald';font-weight:700;font-size:126px;letter-spacing:0.01em;color:#2C2E79;line-height:1">awevirtual<span style="color:#F7873A">.com</span></div></div>
+    <div class="row" style="top:950px"><div id="e-save" class="chip" style="position:relative;font-size:32px;padding:16px 32px;gap:16px">
     <svg width="34" height="40" viewBox="0 0 84 104"><path id="e-bm" d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="#F7873A"/><path d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="none" stroke="#2C2E79" stroke-width="9" stroke-linejoin="round"/></svg>
     Save this for when you're ready</div></div>
-    <div class="row" style="top:1150px"><div id="e-tagl" class="oz" style="font-size:46px;color:#6A6D96">Your marketing team. <span style="color:#F7873A">Without the payroll.</span></div></div>
+    <div class="row" style="top:1090px"><div id="e-tagl" class="oz" style="font-size:46px;color:#6A6D96">Your marketing team. <span style="color:#F7873A">Without the payroll.</span></div></div>
   </div>
   <script>
     
@@ -51,7 +50,6 @@ function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2
     tl.fromTo("#e-lead-w2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 0.87);
     tl.fromTo("#e-lead-w3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 1.29);
     tl.fromTo("#e-url", { opacity: 0, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" }, 1.5);
-    tl.fromTo("#e-ul", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, 1.8);
     pop("#e-save", 3.36); tl.fromTo("#e-bm", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 3.76); tl.set("#e-bm", { opacity: 0 }, 0);
     tl.fromTo("#e-tagl", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, 5.1);
     window.__timelines["end"] = tl;

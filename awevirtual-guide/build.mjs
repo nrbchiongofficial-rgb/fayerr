@@ -295,18 +295,16 @@ const scenes = [];
   s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/av-logo.png" style="width:300px"/></div>`);
   s.js.push(`tl.fromTo("#e-logo", { opacity: 0, scale: 0.7, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.0);`);
   s.lead("e-lead", [["See", 51.68], ["every", 52.39], ["plan", 52.53], ["at", 52.95]], 690);
-  s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:100px;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div>
-    <div id="e-ul" style="margin-top:14px;width:640px;height:10px;border-radius:5px;background:${ORANGE};transform-origin:left center"></div></div>`);
-  s.js.push(`tl.fromTo("#e-url", { opacity: 0, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" }, ${s.at(53.16)});
-    tl.fromTo("#e-ul", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, ${s.at(53.16) + 0.3});`);
-  s.html.push(`<div class="row" style="top:1010px"><div id="e-save" class="chip" style="position:relative;font-size:32px;padding:16px 32px;gap:16px">
+  s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:100px;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div></div>`);
+  s.js.push(`tl.fromTo("#e-url", { opacity: 0, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" }, ${s.at(53.16)});`);
+  s.html.push(`<div class="row" style="top:950px"><div id="e-save" class="chip" style="position:relative;font-size:32px;padding:16px 32px;gap:16px">
     <svg width="34" height="40" viewBox="0 0 84 104"><path id="e-bm" d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="${ORANGE}"/><path d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="none" stroke="${NAVY}" stroke-width="9" stroke-linejoin="round"/></svg>
     Save this for when you're ready</div></div>`);
   s.js.push(`pop("#e-save", ${s.at(55.02)}); tl.fromTo("#e-bm", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, ${s.at(55.02) + 0.42}); tl.set("#e-bm", { opacity: 0 }, 0);`);
-  s.html.push(`<div class="row" style="top:1150px"><div id="e-tagl" class="oz" style="font-size:40px;line-height:1.2;color:#6A6D96">Your marketing team.<br><span style="color:${ORANGE}">Without the payroll.</span></div></div>`);
+  s.html.push(`<div class="row" style="top:1090px"><div id="e-tagl" class="oz" style="font-size:40px;line-height:1.2;color:#6A6D96">Your marketing team.<br><span style="color:${ORANGE}">Without the payroll.</span></div></div>`);
   s.js.push(`tl.fromTo("#e-tagl", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, 5.1);`);
   s.html.push(cursor("e-cur"));
-  s.js.push(`cur("e-cur", [[${s.at(55.02) - 0.1}, 312, 1052, 0.45, true], [${s.at(55.02) + 1.2}, 760, 1300, 0.6, false]]);`);
+  s.js.push(`cur("e-cur", [[${s.at(55.02) - 0.1}, 312, 992, 0.45, true], [${s.at(55.02) + 1.2}, 760, 1300, 0.6, false]]);`);
   s.sfx.push([s.at(55.02) + 0.4, "click", 0.4]);
   scenes.push(s);
 }
