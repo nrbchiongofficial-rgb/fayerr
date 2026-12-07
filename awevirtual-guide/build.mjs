@@ -217,7 +217,7 @@ const scenes = [];
   s.tag("a-tag", "STEP 03", 0.1);
   s.hl("a-hl", [[["Approve", 29.93], ["your", 30.5]], [["first", 30.81], ["drafts.", 31.38, 1]]], { top: 410, size: 136 });
   s.html.push(`<div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid ${NAVY};background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
-     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-logo.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:${ORANGE};background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
+     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-icon.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:${ORANGE};background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
      <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,${ORANGE},#FFC08E);position:relative;overflow:hidden">
        <div style="position:absolute;left:20px;bottom:22px;font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
        <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:${NAVY}"></div></div>
@@ -292,7 +292,7 @@ const scenes = [];
 // ---------------------------------------------------------------- S9 end 51.6 to 59
 {
   const s = makeScene("end", 51.6, TOTAL);
-  s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/av-logo.png" style="width:300px"/></div>`);
+  s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/logo-full.png" style="width:600px"/></div>`);
   s.js.push(`tl.fromTo("#e-logo", { opacity: 0, scale: 0.7, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.0);`);
   s.lead("e-lead", [["See", 51.68], ["every", 52.39], ["plan", 52.53], ["at", 52.95]], 690);
   s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:100px;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div></div>`);
@@ -327,7 +327,7 @@ const bgHtml = `
     <div style="position:absolute;left:300px;top:300px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff 0%,#FFE1C7 12%,#FFA15A 50%,#D9620E 100%);box-shadow:0 40px 60px -20px rgba(217,98,14,.4)"></div>
   </div>
   <div id="bg-sph2" style="position:absolute;left:960px;top:560px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff 0%,#D6D9FA 12%,#7C81E2 46%,${NAVY} 100%)"></div>
-  <div class="row" style="top:226px"><div style="display:flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:10px 26px 10px 18px;box-shadow:0 12px 30px -14px rgba(44,46,121,.35);font-size:28px;font-weight:600;color:#181A44"><img src="assets/av-logo.png" style="height:30px"/>AweVirtual Guide</div></div>`;
+  <div class="row" style="top:226px"><div style="display:flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:10px 26px 10px 18px;box-shadow:0 12px 30px -14px rgba(44,46,121,.35);font-size:28px;font-weight:600;color:#181A44"><img src="assets/logo-full.png" style="height:46px"/><span style="width:2px;height:32px;background:#D9DBEC;border-radius:1px"></span>Guide</div></div>`;
 const bgJs = `
   tl.fromTo("#bg-b1", { x: 0, y: 0 }, { x: 160, y: 120, duration: ${TOTAL}, ease: "sine.inOut" }, 0);
   tl.fromTo("#bg-b2", { x: 0, y: 0 }, { x: -140, y: 160, duration: ${TOTAL}, ease: "sine.inOut" }, 0);

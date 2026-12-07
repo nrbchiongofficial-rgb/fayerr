@@ -203,7 +203,7 @@ const scenes = [];
   s.tag("a-tag", "STEP 03", 0.1);
   s.hl("a-hl", [[["Approve", 29.93], ["your", 30.5]], [["first", 30.81], ["drafts.", 31.38, 1]]], { top: 410, size: 136 });
   s.html.push(`<div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid ${NAVY};background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
-     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-logo.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:${ORANGE};background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
+     <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-icon.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:${ORANGE};background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
      <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,${ORANGE},#FFC08E);position:relative;overflow:hidden">
        <div style="position:absolute;left:20px;bottom:22px;font-family:'Oswald';font-weight:700;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
        <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:${NAVY}"></div></div>
@@ -267,7 +267,7 @@ const scenes = [];
 // ---------------------------------------------------------------- S9 end 51.6 to 59
 {
   const s = makeScene("end", 51.6, TOTAL);
-  s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/av-logo.png" style="width:300px"/></div>`);
+  s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/logo-full.png" style="width:600px"/></div>`);
   s.js.push(`tl.fromTo("#e-logo", { opacity: 0, scale: 0.7, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.0);`);
   s.lead("e-lead", [["See", 51.68], ["every", 52.39], ["plan", 52.53], ["at", 52.95]], 690);
   s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Oswald';font-weight:700;font-size:126px;letter-spacing:0.01em;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div></div>`);
@@ -287,7 +287,7 @@ const bgHtml = `
   <div style="position:absolute;inset:0;background:linear-gradient(165deg,#FDF5EE 0%,#F7F3F8 45%,#EDEDFA 100%)"></div>
   <div id="bg-o" style="position:absolute;left:560px;top:-260px;width:820px;height:820px;border-radius:50%;background:#FFDDBF;opacity:.6;filter:blur(140px)"></div>
   <div id="bg-l" style="position:absolute;left:-320px;top:1150px;width:900px;height:900px;border-radius:50%;background:#C9CBF4;opacity:.55;filter:blur(150px)"></div>
-  <div class="row" style="top:236px"><div style="display:flex;align-items:center;gap:12px;font-family:'Oswald';font-weight:700;font-size:30px;color:${NAVY};letter-spacing:.02em"><img src="assets/av-logo.png" style="height:30px"/>AWEVIRTUAL</div></div>`;
+  <div class="row" style="top:236px"><div style="display:flex;align-items:center;gap:12px;font-family:'Oswald';font-weight:700;font-size:30px;color:${NAVY};letter-spacing:.02em"><img src="assets/logo-full.png" style="height:52px"/></div></div>`;
 const bgJs = `tl.fromTo("#bg-o", { x: 0, y: 0 }, { x: -180, y: 220, duration: ${TOTAL}, ease: "sine.inOut" }, 0);
   tl.fromTo("#bg-l", { x: 0, y: 0 }, { x: 220, y: -180, duration: ${TOTAL}, ease: "sine.inOut" }, 0);`;
 
