@@ -1,0 +1,124 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:'Poppins',sans-serif;color:#181A44;overflow:hidden}
+.row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.lead{font-size:46px;font-weight:500;color:#4B4D6E;letter-spacing:-0.01em;line-height:1.3}
+.hero{font-size:104px;font-weight:800;letter-spacing:-0.04em;line-height:1.02;color:#181A44}
+.sub{margin-top:14px;font-size:40px;font-weight:500;color:#4B4D6E;display:flex;align-items:center;gap:14px}
+.w{display:inline-block}
+.r{color:#E5484D}
+.o{background:linear-gradient(180deg,#FFA65E 0%,#F57A1C 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 0.04em}
+.n{background:linear-gradient(180deg,#575CD6 0%,#2C2E79 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 0.04em}
+.badge{background:#2C2E79;color:#fff;font-size:28px;font-weight:700;letter-spacing:0.08em;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
+.badge.or{background:linear-gradient(180deg,#F98431,#DC5E08);box-shadow:0 10px 24px -8px rgba(252,137,48,.6)}
+.pill{display:inline-block;background:linear-gradient(180deg,#F98431,#DC5E08);color:#fff;font-weight:700;font-size:34px;padding:6px 22px;border-radius:40px;box-shadow:0 10px 22px -8px rgba(252,137,48,.6)}
+.card{position:absolute;left:192px;width:696px;background:rgba(255,255,255,.9);border:1.5px solid rgba(44,46,121,.08);border-radius:34px;box-shadow:0 40px 70px -30px rgba(44,46,121,.35),0 2px 0 rgba(255,255,255,.9) inset;padding:36px 40px}
+.card-h{display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;height:44px}
+.card-h .meta{font-size:28px;font-weight:600;color:#FC8930}
+.card-h .ttl{display:flex;align-items:center;gap:12px}
+.dot{width:14px;height:14px;border-radius:50%;background:#FC8930;display:inline-block}
+.dots{display:flex;gap:8px}.dots i{width:14px;height:14px;border-radius:50%;display:block}
+.cursor{position:absolute;left:0;top:0;z-index:50;filter:drop-shadow(0 8px 10px rgba(24,26,68,.3))}
+.chip{position:absolute;width:320px;height:76px;border-radius:40px;background:#fff;border:1.5px solid rgba(44,46,121,.12);display:flex;align-items:center;justify-content:center;gap:12px;font-size:30px;font-weight:600;box-shadow:0 14px 30px -16px rgba(44,46,121,.35)}
+.chip .dot{background:#2C2E79}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;border-radius:30px;font-size:28px;font-weight:600;background:#EEF0FA;color:#2C2E79}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:60px;font-weight:700;color:#fff;background:#2C2E79;box-shadow:0 18px 34px -14px rgba(44,46,121,.7)}
+.icon{position:absolute;left:0;right:0;display:flex;justify-content:center}
+</style>
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1920">
+    <div class="row head" id="in-h1" style="top:470px">
+      <div class="lead"><span class="w">Hello,</span></div>
+      <div class="hero"><span class="w"><span class="n">Founders</span></span></div>
+      
+    </div>
+   <div class="row head" id="in-h2" style="top:470px">
+      <div class="lead"><span class="w">Today</span> <span class="w">I'll</span> <span class="w">show</span> <span class="w">you</span> <span class="w">how</span> <span class="w">to</span></div>
+      <div class="hero"><span class="w">Get</span> <span class="w">Your</span></div>
+      <div class="hero"><span class="w"><span class="o">Time</span></span> <span class="w"><span class="o">Back</span></span></div>
+      
+    </div>
+   <div class="row head" id="in-h3" style="top:470px">
+      <div class="lead"><span class="w">With</span> <span class="w">the</span> <span class="w">help</span> <span class="w">of</span> <span class="w">a</span></div>
+      <div class="hero"><span class="w"><span class="n">Virtual</span></span></div>
+      <div class="hero"><span class="w"><span class="n">Assistant</span></span></div>
+      
+    </div>
+   <div class="row head" id="in-h4" style="top:760px">
+      <div class="lead"><span class="w">So,</span></div>
+      
+      
+    </div>
+   <div class="icon" style="top:860px"><div id="in-orb" style="width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0%,#C8CBF6 14%,#6B70DA 48%,#2C2E79 100%);box-shadow:0 40px 60px -20px rgba(44,46,121,.55)"></div></div>
+   <svg id="in-sp1" style="position:absolute;left:330px;top:850px" width="64" height="64" viewBox="0 0 24 24"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#FC8930"/></svg>
+   <svg id="in-sp2" style="position:absolute;left:700px;top:1030px" width="44" height="44" viewBox="0 0 24 24"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#FC8930"/></svg>
+   <svg id="in-sp3" style="position:absolute;left:690px;top:860px" width="34" height="34" viewBox="0 0 24 24"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#2C2E79"/></svg>
+   <div class="row" style="top:850px"><div class="btn" id="in-btn" style="width:520px;height:110px;font-size:42px;gap:16px">Let's get started <span style="font-size:46px">→</span></div></div>
+   <svg class="cursor" id="in-cur" width="64" height="64" viewBox="0 0 24 24"><path d="M4 2.5 L4 19.5 L8.6 15.4 L11.6 22 L14.6 20.6 L11.7 14.2 L18 14.2 Z" fill="#fff" stroke="#181A44" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  </div>
+  <script>
+    
+const tl = gsap.timeline({ paused: true });
+const $ = (s) => document.querySelectorAll(s);
+function headIn(id, t, mode) {
+  const lead = $("#" + id + " .lead .w"), hero = $("#" + id + " .hero .w"), sub = $("#" + id + " .sub");
+  if (lead.length) tl.fromTo(lead, { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out", stagger: 0.07 }, t);
+  const ht = t + (lead.length ? 0.22 : 0);
+  if (!hero.length) return;
+  if (mode === "rise") tl.fromTo(hero, { opacity: 0, y: 70, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out", stagger: 0.09 }, ht);
+  else if (mode === "scale") tl.fromTo(hero, { opacity: 0, scale: 1.35, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "power4.out", stagger: 0.08 }, ht);
+  else tl.fromTo(hero, { opacity: 0, filter: "blur(12px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "power3.out", stagger: 0.09 }, ht);
+  if (sub.length) tl.fromTo(sub, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power3.out" }, ht + 0.35);
+}
+function typeLead(id, t, cps) {
+  const el = document.querySelector("#" + id + " .lead");
+  const chars = [];
+  el.querySelectorAll(".w").forEach((w) => { const txt = w.textContent; w.textContent = ""; for (const ch of txt) { const s = document.createElement("span"); s.textContent = ch; w.appendChild(s); chars.push(s); } });
+  tl.fromTo(chars, { opacity: 0 }, { opacity: 1, duration: 0.01, stagger: 1 / (cps || 22) }, t);
+  return chars.length / (cps || 22);
+}
+function headOut(id, t) {
+  tl.fromTo($("#" + id + " .w, #" + id + " .sub"), { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.02, immediateRender: false }, t);
+}
+function show(sel, t, from, dur, ease) {
+  from = Object.assign({ opacity: 0 }, from || {});
+  const to = { opacity: 1, duration: dur || 0.5, ease: ease || "expo.out" };
+  for (const k in from) if (k !== "opacity") to[k] = k === "filter" ? "blur(0px)" : (k === "scale" || k === "scaleX" || k === "scaleY") ? 1 : 0;
+  tl.fromTo(sel, from, to, t);
+}
+function hide(sel, t, extra, dur) {
+  tl.to(sel, Object.assign({ opacity: 0, filter: "blur(10px)", duration: dur || 0.25, ease: "power2.in" }, extra || {}), t);
+}
+function pop(sel, t) { tl.fromTo(sel, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2.2)" }, t); }
+function cur(id, moves) {
+  const c = "#" + id;
+  tl.set(c, { x: moves[0][1] + 260, y: moves[0][2] + 420, opacity: 0, transformOrigin: "0 0" }, 0);
+  moves.forEach(([t, x, y, d, click]) => {
+    tl.to(c, { opacity: 1, duration: 0.15 }, t);
+    tl.to(c, { x: x, y: y, duration: d, ease: "power3.inOut" }, t);
+    if (click) { tl.to(c, { scale: 0.8, duration: 0.07, ease: "power2.in" }, t + d); tl.to(c, { scale: 1, duration: 0.2, ease: "power2.out" }, t + d + 0.07); }
+  });
+}
+function press(sel, t) { tl.to(sel, { scale: 0.93, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
+function count(sel, t, a, b, dur, ease) {
+  const el = document.querySelector(sel); const o = { v: a };
+  tl.fromTo(o, { v: a }, { v: b, duration: dur, ease: ease || "power2.inOut", onUpdate: () => { el.textContent = Math.round(o.v) + "%"; } }, t);
+}
+
+    headIn("in-h1", 0.05, "scale"); headOut("in-h1", 1.45);
+   typeLead("in-h2", 1.7, 30); headIn2();
+   function headIn2(){ tl.fromTo($("#in-h2 .hero .w"), { opacity: 0, y: 60, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out", stagger: 0.1 }, 2.65); }
+   headOut("in-h2", 4.15);
+   headIn("in-h3", 4.4, "blur");
+   show("#in-orb", 4.7, { scale: 0.3, filter: "blur(20px)" }, 0.8, "expo.out");
+   pop("#in-sp1", 5.05); pop("#in-sp3", 5.2); pop("#in-sp2", 5.3);
+   tl.to("#in-orb", { y: -16, duration: 1.2, ease: "sine.inOut" }, 5.0);
+   headOut("in-h3", 6.0); hide("#in-orb, #in-sp1, #in-sp2, #in-sp3", 6.0, { scale: 0.6 }, 0.25);
+   headIn("in-h4", 6.2, "blur");
+   show("#in-btn", 6.3, { y: 40, scale: 0.9 }, 0.6, "expo.out");
+   cur("in-cur", [[6.55, 640, 930, 0.5, true]]);
+   press("#in-btn", 7.05);
+   tl.to("#in-btn", { backgroundColor: "#FC8930", duration: 0.15 }, 7.07);
+   headOut("in-h4", 7.45); hide("#in-btn, #in-cur", 7.45, { scale: 1.15 }, 0.3);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
