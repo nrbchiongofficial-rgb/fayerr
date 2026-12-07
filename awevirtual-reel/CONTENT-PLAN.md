@@ -35,9 +35,9 @@ Each one ends with a reason to visit the profile or the pricing page.
 
 | # | Idea | Hook (first line on screen) | Format | CTA |
 | --- | --- | --- | --- | --- |
-| 1 | **The hero reel** (script below) | "Marketing shouldn't be your second job." | Reel, 60s | Link in bio → plans |
+| 1 | **The hero reel** (script below) | "Marketing shouldn't be your second job." | Reel, 60s | "See plans at awevirtual.com" |
 | 2 | What each plan actually includes | "Here's exactly what $349 a month gets you." | Carousel | "All plans are on our site" |
-| 3 | Your first 5 days with us | "You click Start on Monday. Here's what happens next." | Reel, day-by-day | Link in bio |
+| 3 | Your first 5 days with us | "You click Start on Monday. Here's what happens next." | Reel, day-by-day | "Start at awevirtual.com" |
 | 4 | Approving posts from your phone | "This is how long approving a week of posts takes." | Screen-record Reel | "Nothing posts without your yes" |
 | 5 | Google Business Profile check-up | "5 things to update on your Google profile this week." | Carousel, saveable | Save + follow |
 | 6 | Mobile website test | "Open your website on your phone. If you see these 3 things, you're losing customers." | Reel | "We build mobile-first sites" |
@@ -50,10 +50,12 @@ Each one ends with a reason to visit the profile or the pricing page.
 
 **Getting people from the post to the site**
 - Pin three posts to the profile: the hero reel (#1), the plans carousel (#2) and a client project (#8).
-- Link in bio: one link to `/pricing`, not a link tree. The website already does the selling.
+- Say the web address out loud and show it on screen: "awevirtual.com". It's short and easy to remember, so people can type it in.
+- Add a link sticker to `awevirtual.com/pricing` on every Story, so people can tap through.
+- Recommended: add `awevirtual.com` to the Instagram bio as well. It takes a minute and gives every post a place to send people.
 - Stories: every Reel gets a Story repost with a link sticker to `/pricing`.
 - Post on Instagram, Facebook and TikTok, plus LinkedIn for #2, #3 and #9, which speak to business owners.
-- Captions: end each one with a single clear action. "See plans: link in bio" beats "Contact us for more info."
+- Captions: end each one with a single clear action. "See plans at awevirtual.com" beats "Contact us for more info."
 
 ---
 
@@ -74,7 +76,7 @@ Each one ends with a reason to visit the profile or the pricing page.
 | **0:28 to 0:37** | 03 · **Approve your first drafts.** Within 5 business days | Step three: approve your first drafts. / You'll see them within five business days, / and nothing posts or goes live without your yes. |
 | **0:37 to 0:46** | **No long contracts.** Your domain stays yours. | One more thing: / social and design plans are month-to-month. / And if we build your site, the domain stays in your name. |
 | **0:46 to 0:53** | Consistent posts. Fresh designs. A site that's **cared for.** | That's it. Consistent posts, fresh designs, and a website that's cared for, / while you run your business. |
-| **0:53 to 1:00** | **AweVirtual** · See plans: link in bio | Tap the link in our bio to see plans, / and save this for when you're ready. |
+| **0:53 to 1:00** | **awevirtual.com** · See plans | See every plan at awevirtual.com, / and save this for when you're ready. |
 
 ### Full read (for the recording)
 
@@ -94,7 +96,7 @@ Each one ends with a reason to visit the profile or the pricing page.
 >
 > That's it. Consistent posts, fresh designs, and a website that's cared for, while you run your business.
 >
-> Tap the link in our bio to see plans, and save this for when you're ready.
+> See every plan at awevirtual.com, and save this for when you're ready.
 
 ### Caption (ready to paste)
 
@@ -102,7 +104,7 @@ Each one ends with a reason to visit the profile or the pricing page.
 >
 > Social media, websites and design for small businesses. Prices on the page, no sales calls, and nothing goes live without your yes.
 >
-> See plans: link in bio.
+> See every plan at awevirtual.com
 >
 > #smallbusinessmarketing #socialmediamanagement #smallbusinessowner #atlantasmallbusiness #webdesign #graphicdesign #marketingtips
 
@@ -126,7 +128,7 @@ Use these after the hero reel. Each one sells one service and sends people to th
 | 0:03 to 0:10 | Up to **3 platforms** | Consistent, on-brand posts on up to three platforms. You choose: Instagram, Facebook, TikTok, LinkedIn or Google Business Profile. |
 | 0:10 to 0:17 | Graphics · Captions · **Monthly report** | We make the graphics, write the captions, and send you a report every month. |
 | 0:17 to 0:22 | Ads? **On request.** | Want to run ads? We'll set them up and optimize them on any plan. |
-| 0:22 to 0:30 | From **$349/mo** · See social plans | Plans start at three forty-nine a month, month-to-month, and nothing posts without your yes. See social plans: link in bio. |
+| 0:22 to 0:30 | From **$349/mo** · awevirtual.com | Plans start at three forty-nine a month, month-to-month, and nothing posts without your yes. See social plans at awevirtual.com. |
 
 ### B. Websites · "From $247 to build"
 
@@ -136,7 +138,7 @@ Use these after the hero reel. Each one sells one service and sends people to th
 | 0:03 to 0:09 | **Fast. Mobile-first.** | We build fast, mobile-first sites, and keep caring for them after launch. |
 | 0:09 to 0:18 | Email a change → **Preview link** → You approve | Need a change? Just email us. You'll get a preview link, and nothing goes live until you approve it. |
 | 0:18 to 0:23 | Your domain. **Your name.** | Your domain stays in your name. No lock-in. |
-| 0:23 to 0:30 | From **$247** to build · See website plans | Builds start at two forty-seven. See website plans: link in bio. |
+| 0:23 to 0:30 | From **$247** to build · awevirtual.com | Builds start at two forty-seven. See website plans at awevirtual.com. |
 
 ### C. Unlimited Design · "$497/mo"
 
@@ -146,7 +148,7 @@ Use these after the hero reel. Each one sells one service and sends people to th
 | 0:03 to 0:10 | Logos · Flyers · Ads · Menus · **Reels** | Logos, flyers, ads, social graphics, menus, even Reels. |
 | 0:10 to 0:18 | Unlimited requests · **2 at a time** | With Unlimited Design, send as many requests as you like. We work on two at a time. |
 | 0:18 to 0:23 | Ready in **2 to 3 business days** | Each one is ready in two to three business days. |
-| 0:23 to 0:30 | **$497/mo** · See Unlimited Design | Four ninety-seven a month, month-to-month. See Unlimited Design: link in bio. |
+| 0:23 to 0:30 | **$497/mo** · awevirtual.com | Four ninety-seven a month, month-to-month. See Unlimited Design at awevirtual.com. |
 
 **Read prices the way people say them out loud:** "three forty-nine a month", "two forty-seven", "four ninety-seven". The screen shows the exact figures.
 
