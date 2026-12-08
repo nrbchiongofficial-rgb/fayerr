@@ -10,20 +10,22 @@ const NAVY = "#2C2E79", ORANGE = "#F7873A", INK = "#22255E", GREEN = "#1E9E63";
 
 // ---------- shared css ----------
 const CSS = `
-#root{position:absolute;inset:0;font-family:'Open Sans',sans-serif;color:${INK};overflow:hidden}
+@font-face{font-family:'Norwester';src:url('assets/fonts/norwester.otf') format('opentype');font-weight:100 900;font-display:block}
+*{font-synthesis:none}
+#root{position:absolute;inset:0;font-family:'Norwester',sans-serif;color:${INK};overflow:hidden}
 .row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
-.hl{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:${NAVY};line-height:0.98;letter-spacing:0.005em}
+.hl{font-family:'Norwester',sans-serif;font-weight:700;text-transform:uppercase;color:${NAVY};line-height:0.98;letter-spacing:0.005em}
 .hl .ln{display:block;white-space:nowrap}
 .w{display:inline-block}
 .acc{color:${ORANGE}}
 .lead{font-size:44px;font-weight:600;color:#4A4D7A}
-.tag{font-family:'Oswald',sans-serif;font-weight:700;font-size:36px;letter-spacing:0.06em;color:${NAVY};background:#FDE6D3;padding:6px 28px;border-radius:16px}
+.tag{font-family:'Norwester',sans-serif;font-weight:700;font-size:36px;letter-spacing:0.06em;color:${NAVY};background:#FDE6D3;padding:6px 28px;border-radius:16px}
 .card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
 .chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:${INK};box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
 .dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
 .bar{height:12px;border-radius:6px;background:#E6E7F3}
 .dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
-.oz{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:${NAVY}}
+.oz{font-family:'Norwester',sans-serif;font-weight:700;text-transform:uppercase;color:${NAVY}}
 `;
 
 const HELPERS = `
@@ -78,7 +80,7 @@ const browser = (id, x, y) => `
 <div id="${id}" class="card" style="left:${x}px;top:${y}px;width:380px;height:260px;border-radius:18px;overflow:hidden">
   <div style="height:40px;display:flex;align-items:center;gap:12px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:15px;color:#6A6D96;padding:2px 12px;font-weight:600">yourbusiness.com</div></div>
   <div style="position:absolute;left:18px;top:56px;width:16px;height:16px;border-radius:4px;background:${ORANGE}"></div>
-  <div style="position:absolute;left:18px;top:92px;font-family:'Oswald';font-weight:700;font-size:30px;line-height:1;color:${NAVY}">YOUR SITE,<br><span style="color:${ORANGE}">HANDLED</span></div>
+  <div style="position:absolute;left:18px;top:92px;font-family:'Norwester',sans-serif;font-weight:700;font-size:30px;line-height:1;color:${NAVY}">YOUR SITE,<br><span style="color:${ORANGE}">HANDLED</span></div>
   <div class="bar" style="position:absolute;left:18px;top:168px;width:120px;height:7px"></div><div class="bar" style="position:absolute;left:18px;top:182px;width:80px;height:7px"></div>
   <div style="position:absolute;left:18px;top:204px;width:84px;height:22px;border-radius:11px;background:${ORANGE}"></div>
   <div style="position:absolute;left:200px;top:86px;width:160px;height:140px;border-radius:10px;background:#fff;box-shadow:0 14px 28px -12px rgba(44,46,121,.35);display:flex;align-items:flex-end;gap:8px;padding:12px">
@@ -89,7 +91,7 @@ const flyer = (id, x, y) => `
   <div style="height:40px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:14px;color:#6A6D96;padding:2px 10px;font-weight:600">design-pack/flyer.pdf</div></div>
   <div style="margin:16px;height:250px;border-radius:12px;background:${NAVY};position:relative;overflow:hidden">
     <div style="position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:${ORANGE}"></div>
-    <div style="position:absolute;left:18px;top:60px;font-family:'Oswald';font-weight:700;font-size:44px;line-height:.95;color:#fff">NOW<br>OPEN</div>
+    <div style="position:absolute;left:18px;top:60px;font-family:'Norwester',sans-serif;font-weight:700;font-size:44px;line-height:.95;color:#fff">NOW<br>OPEN</div>
     <div style="position:absolute;left:18px;top:170px;width:120px;height:8px;border-radius:4px;background:rgba(255,255,255,.5)"></div>
     <div style="position:absolute;left:18px;top:186px;width:90px;height:8px;border-radius:4px;background:rgba(255,255,255,.35)"></div>
     <div style="position:absolute;left:18px;top:208px;width:90px;height:24px;border-radius:12px;background:${ORANGE}"></div>
@@ -167,7 +169,7 @@ const scenes = [];
   s.js.push(`tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, ${s.at(16.99)});`);
   s.js.push(`tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, ${s.at(18.1)});`);
   s.js.push(`tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "${ORANGE}", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, ${s.at(18.48)});`);
-  s.html.push(`<div class="row" style="top:1180px"><div id="p-nosale" class="chip" style="position:relative;background:${NAVY};color:#fff;font-family:'Oswald';font-size:40px;letter-spacing:.04em;padding:14px 34px">
+  s.html.push(`<div class="row" style="top:1180px"><div id="p-nosale" class="chip" style="position:relative;background:${NAVY};color:#fff;font-family:'Norwester',sans-serif;font-size:40px;letter-spacing:.04em;padding:14px 34px">
     <svg width="40" height="40" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z" fill="#fff"/><path d="M3 3l18 18" stroke="${ORANGE}" stroke-width="2.6" stroke-linecap="round"/></svg>NO SALES CALLS</div></div>`);
   s.js.push(`pop("#p-nosale", ${s.at(20.39)});`);
   s.js.push(`out("#p-tag, #p-hl .w, #p-nosale", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);`);
@@ -205,7 +207,7 @@ const scenes = [];
   s.html.push(`<div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid ${NAVY};background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
      <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-icon.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:${ORANGE};background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
      <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,${ORANGE},#FFC08E);position:relative;overflow:hidden">
-       <div style="position:absolute;left:20px;bottom:22px;font-family:'Oswald';font-weight:700;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
+       <div style="position:absolute;left:20px;bottom:22px;font-family:'Norwester',sans-serif;font-weight:700;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
        <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:${NAVY}"></div></div>
      <div class="bar" style="margin-top:16px;width:240px;height:10px"></div><div class="bar" style="margin-top:10px;width:180px;height:10px"></div>
      <div id="a-btn" style="position:absolute;left:18px;right:18px;bottom:22px;height:64px;border-radius:32px;background:${NAVY};color:#fff;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center"><span id="a-b1">Approve</span><span id="a-b2" style="position:absolute">✓ Approved</span></div>
@@ -270,7 +272,7 @@ const scenes = [];
   s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/logo-full.png" style="width:600px"/></div>`);
   s.js.push(`tl.fromTo("#e-logo", { opacity: 0, scale: 0.7, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.0);`);
   s.lead("e-lead", [["See", 51.68], ["every", 52.39], ["plan", 52.53], ["at", 52.95]], 690);
-  s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Oswald';font-weight:700;font-size:126px;letter-spacing:0.01em;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div></div>`);
+  s.html.push(`<div class="row" style="top:760px"><div id="e-url" style="font-family:'Norwester',sans-serif;font-weight:700;font-size:126px;letter-spacing:0.01em;color:${NAVY};line-height:1">awevirtual<span style="color:${ORANGE}">.com</span></div></div>`);
   s.js.push(`tl.fromTo("#e-url", { opacity: 0, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" }, ${s.at(53.16)});`);
   s.html.push(`<div class="row" style="top:950px"><div id="e-save" class="chip" style="position:relative;font-size:32px;padding:16px 32px;gap:16px">
     <svg width="34" height="40" viewBox="0 0 84 104"><path id="e-bm" d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="${ORANGE}"/><path d="M10 8C10 5 12 3 15 3H69C72 3 74 5 74 8V98L42 76L10 98Z" fill="none" stroke="${NAVY}" stroke-width="9" stroke-linejoin="round"/></svg>
@@ -287,7 +289,7 @@ const bgHtml = `
   <div style="position:absolute;inset:0;background:linear-gradient(165deg,#FDF5EE 0%,#F7F3F8 45%,#EDEDFA 100%)"></div>
   <div id="bg-o" style="position:absolute;left:560px;top:-260px;width:820px;height:820px;border-radius:50%;background:#FFDDBF;opacity:.6;filter:blur(140px)"></div>
   <div id="bg-l" style="position:absolute;left:-320px;top:1150px;width:900px;height:900px;border-radius:50%;background:#C9CBF4;opacity:.55;filter:blur(150px)"></div>
-  <div class="row" style="top:236px"><div style="display:flex;align-items:center;gap:12px;font-family:'Oswald';font-weight:700;font-size:30px;color:${NAVY};letter-spacing:.02em"><img src="assets/logo-full.png" style="height:52px"/></div></div>`;
+  <div class="row" style="top:236px"><div style="display:flex;align-items:center;gap:12px;font-family:'Norwester',sans-serif;font-weight:700;font-size:30px;color:${NAVY};letter-spacing:.02em"><img src="assets/logo-full.png" style="height:52px"/></div></div>`;
 const bgJs = `tl.fromTo("#bg-o", { x: 0, y: 0 }, { x: -180, y: 220, duration: ${TOTAL}, ease: "sine.inOut" }, 0);
   tl.fromTo("#bg-l", { x: 0, y: 0 }, { x: 220, y: -180, duration: ${TOTAL}, ease: "sine.inOut" }, 0);`;
 
@@ -323,7 +325,8 @@ fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html>
     <meta name="viewport" content="width=${W}, height=${H}" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
-      * { margin: 0; padding: 0; box-sizing: border-box; }
+      @font-face { font-family: 'Norwester'; src: url('assets/fonts/norwester.otf') format('opentype'); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; font-synthesis: none; }
       html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; background: #F7F3F8; }
       #root { width: 100%; height: 100%; position: relative; }
     </style>

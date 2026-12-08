@@ -1,19 +1,21 @@
 <template>
   <style>
-#root{position:absolute;inset:0;font-family:'Open Sans',sans-serif;color:#22255E;overflow:hidden}
+@font-face{font-family:'Norwester';src:url('assets/fonts/norwester.otf') format('opentype');font-weight:100 900;font-display:block}
+*{font-synthesis:none}
+#root{position:absolute;inset:0;font-family:'Norwester',sans-serif;color:#22255E;overflow:hidden}
 .row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
-.hl{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79;line-height:0.98;letter-spacing:0.005em}
+.hl{font-family:'Norwester',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79;line-height:0.98;letter-spacing:0.005em}
 .hl .ln{display:block;white-space:nowrap}
 .w{display:inline-block}
 .acc{color:#F7873A}
 .lead{font-size:44px;font-weight:600;color:#4A4D7A}
-.tag{font-family:'Oswald',sans-serif;font-weight:700;font-size:36px;letter-spacing:0.06em;color:#2C2E79;background:#FDE6D3;padding:6px 28px;border-radius:16px}
+.tag{font-family:'Norwester',sans-serif;font-weight:700;font-size:36px;letter-spacing:0.06em;color:#2C2E79;background:#FDE6D3;padding:6px 28px;border-radius:16px}
 .card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
 .chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
 .dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
 .bar{height:12px;border-radius:6px;background:#E6E7F3}
 .dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
-.oz{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79}
+.oz{font-family:'Norwester',sans-serif;font-weight:700;text-transform:uppercase;color:#2C2E79}
 </style>
   <div id="root" data-composition-id="payoff" data-width="1080" data-height="1920">
     <div class="row" style="top:360px"><div class="hl" id="o-hl" style="font-size:170px"><span class="ln"><span class="w" id="o-hl-w0">That's</span> <span class="w acc" id="o-hl-w1">it.</span></span></div></div>
@@ -30,7 +32,7 @@
   <div style="height:40px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:14px;color:#6A6D96;padding:2px 10px;font-weight:600">design-pack/flyer.pdf</div></div>
   <div style="margin:16px;height:250px;border-radius:12px;background:#2C2E79;position:relative;overflow:hidden">
     <div style="position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:#F7873A"></div>
-    <div style="position:absolute;left:18px;top:60px;font-family:'Oswald';font-weight:700;font-size:44px;line-height:.95;color:#fff">NOW<br>OPEN</div>
+    <div style="position:absolute;left:18px;top:60px;font-family:'Norwester',sans-serif;font-weight:700;font-size:44px;line-height:.95;color:#fff">NOW<br>OPEN</div>
     <div style="position:absolute;left:18px;top:170px;width:120px;height:8px;border-radius:4px;background:rgba(255,255,255,.5)"></div>
     <div style="position:absolute;left:18px;top:186px;width:90px;height:8px;border-radius:4px;background:rgba(255,255,255,.35)"></div>
     <div style="position:absolute;left:18px;top:208px;width:90px;height:24px;border-radius:12px;background:#F7873A"></div>
@@ -40,7 +42,7 @@
 <div id="o-br" class="card" style="left:600px;top:910px;width:380px;height:260px;border-radius:18px;overflow:hidden">
   <div style="height:40px;display:flex;align-items:center;gap:12px;padding:0 14px;border-bottom:1.5px solid #EEEFF7"><div class="dots3"><i style="background:#FF6159"></i><i style="background:#FFBD2E"></i><i style="background:#28C840"></i></div><div style="background:#EEEFF8;border-radius:6px;font-size:15px;color:#6A6D96;padding:2px 12px;font-weight:600">yourbusiness.com</div></div>
   <div style="position:absolute;left:18px;top:56px;width:16px;height:16px;border-radius:4px;background:#F7873A"></div>
-  <div style="position:absolute;left:18px;top:92px;font-family:'Oswald';font-weight:700;font-size:30px;line-height:1;color:#2C2E79">YOUR SITE,<br><span style="color:#F7873A">HANDLED</span></div>
+  <div style="position:absolute;left:18px;top:92px;font-family:'Norwester',sans-serif;font-weight:700;font-size:30px;line-height:1;color:#2C2E79">YOUR SITE,<br><span style="color:#F7873A">HANDLED</span></div>
   <div class="bar" style="position:absolute;left:18px;top:168px;width:120px;height:7px"></div><div class="bar" style="position:absolute;left:18px;top:182px;width:80px;height:7px"></div>
   <div style="position:absolute;left:18px;top:204px;width:84px;height:22px;border-radius:11px;background:#F7873A"></div>
   <div style="position:absolute;left:200px;top:86px;width:160px;height:140px;border-radius:10px;background:#fff;box-shadow:0 14px 28px -12px rgba(44,46,121,.35);display:flex;align-items:flex-end;gap:8px;padding:12px">

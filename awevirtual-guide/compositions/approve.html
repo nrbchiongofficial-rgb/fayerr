@@ -1,20 +1,22 @@
 <template>
   <style>
-#root{position:absolute;inset:0;font-family:'Poppins',sans-serif;color:#22255E;overflow:hidden}
+@font-face{font-family:'Norwester';src:url('assets/fonts/norwester.otf') format('opentype');font-weight:100 900;font-display:block}
+*{font-synthesis:none}
+#root{position:absolute;inset:0;font-family:'Norwester',sans-serif;color:#22255E;overflow:hidden}
 .row{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
-.hl{font-family:'Poppins',sans-serif;font-weight:800;color:#181A44;line-height:1.04;letter-spacing:-0.04em}
+.hl{font-family:'Norwester',sans-serif;font-weight:800;color:#181A44;line-height:1.04;letter-spacing:0.01em}
 .hl .ln{display:block;white-space:nowrap}
 .w{display:inline-block}
 .acc{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
 .hl.acc .w{background:linear-gradient(180deg,#FFA65E 0%,#F2741A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
-.lead{font-family:'Poppins',sans-serif;font-size:44px;font-weight:500;color:#4B4D6E}
-.tag{font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.08em;color:#fff;background:#2C2E79;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
+.lead{font-family:'Norwester',sans-serif;font-size:44px;font-weight:500;color:#4B4D6E}
+.tag{font-family:'Norwester',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.08em;color:#fff;background:#2C2E79;padding:8px 26px;border-radius:40px;box-shadow:0 10px 24px -8px rgba(44,46,121,.5)}
 .card{position:absolute;background:#fff;border-radius:28px;border:1.5px solid rgba(44,46,121,.08);box-shadow:0 40px 70px -34px rgba(44,46,121,.4)}
 .chip{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 24px;font-size:28px;font-weight:700;color:#22255E;box-shadow:0 18px 34px -16px rgba(44,46,121,.45);white-space:nowrap}
 .dot{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
 .bar{height:12px;border-radius:6px;background:#E6E7F3}
 .dots3{display:flex;gap:8px}.dots3 i{width:13px;height:13px;border-radius:50%;display:block}
-.oz{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-0.02em;color:#181A44}
+.oz{font-family:'Norwester',sans-serif;font-weight:700;letter-spacing:0.01em;color:#181A44}
 .cursor{position:absolute;left:0;top:0;z-index:50;filter:drop-shadow(0 8px 10px rgba(24,26,68,.3))}
 </style>
   <div id="root" data-composition-id="approve" data-width="1080" data-height="1920">
@@ -23,7 +25,7 @@
     <div class="row" style="top:700px"><div id="a-phone" style="width:330px;height:560px;border-radius:48px;border:13px solid #2C2E79;background:#fff;padding:20px 18px;position:relative;box-shadow:0 50px 80px -34px rgba(44,46,121,.6)">
      <div style="display:flex;align-items:center;gap:10px"><img src="assets/av-icon.png" style="width:40px"/><span style="font-size:20px;font-weight:700">Draft post</span><span id="a-stat" style="margin-left:auto;font-size:17px;font-weight:700;color:#F7873A;background:#FDEBDD;padding:3px 10px;border-radius:12px">Waiting on your yes</span></div>
      <div style="margin-top:14px;height:250px;border-radius:16px;background:linear-gradient(135deg,#F7873A,#FFC08E);position:relative;overflow:hidden">
-       <div style="position:absolute;left:20px;bottom:22px;font-family:'Poppins';font-weight:800;letter-spacing:-0.03em;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
+       <div style="position:absolute;left:20px;bottom:22px;font-family:'Norwester',sans-serif;font-weight:800;letter-spacing:0.01em;font-size:44px;line-height:.95;color:#fff">THIS<br>WEEKEND</div>
        <div style="position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:#2C2E79"></div></div>
      <div class="bar" style="margin-top:16px;width:240px;height:10px"></div><div class="bar" style="margin-top:10px;width:180px;height:10px"></div>
      <div id="a-btn" style="position:absolute;left:18px;right:18px;bottom:22px;height:64px;border-radius:32px;background:#2C2E79;color:#fff;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center"><span id="a-b1">Approve</span><span id="a-b2" style="position:absolute">✓ Approved</span></div>
