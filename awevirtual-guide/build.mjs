@@ -169,8 +169,8 @@ const scenes = [];
     ["Unlimited design", "", "$497", "/mo", "#FDF1D6", `<path d="M5 19l2.5-7.5L15 4l5 5-7.5 7.5Z" fill="none" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13" r="1.8" fill="${NAVY}"/>`, 16.14],
   ];
   svc.forEach(([name, pre, price, post, tile, icon], i) => {
-    s.html.push(`<div class="card" id="p-c${i}" style="left:150px;top:${640 + i * 176}px;width:780px;height:152px;display:flex;align-items:center;gap:26px;padding:0 30px">
-      <div style="width:92px;height:92px;border-radius:24px;background:${tile};display:flex;align-items:center;justify-content:center;flex:none"><svg width="46" height="46" viewBox="0 0 24 24">${icon}</svg></div>
+    s.html.push(`<div class="card" id="p-c${i}" style="left:150px;top:${610 + i * 150}px;width:780px;height:134px;display:flex;align-items:center;gap:26px;padding:0 30px">
+      <div style="width:84px;height:84px;border-radius:22px;background:${tile};display:flex;align-items:center;justify-content:center;flex:none"><svg width="46" height="46" viewBox="0 0 24 24">${icon}</svg></div>
       <div style="text-align:left"><div class="oz" style="font-size:38px;line-height:1.05">${name}</div>
       <div id="p-pr${i}" style="font-size:28px;font-weight:600;color:#5A5D88;margin-top:6px;transform-origin:left center">${pre} <b style="font-size:40px;color:${NAVY};font-weight:800">${price}</b>${post}</div></div>
       <div id="p-ring${i}" style="position:absolute;inset:-5px;border-radius:32px;border:4px solid ${ORANGE}"></div></div>`);
@@ -178,15 +178,24 @@ const scenes = [];
     s.js.push(`tl.set("#p-ring${i}", { opacity: 0 }, 0);`);
     s.sfx.push([s.at(svc[i][6]) + 0.08, "pop", 0.18]);
   });
+  s.html.push(`<div class="card" id="p-bundle" style="left:150px;top:1066px;width:780px;height:176px;background:${NAVY};border:none;display:flex;align-items:center;justify-content:space-between;padding:0 34px;box-shadow:0 40px 70px -30px rgba(44,46,121,.65)">
+    <div style="text-align:left"><div style="font-size:28px;letter-spacing:.06em;color:${ORANGE}">All three · Bundle</div>
+      <div class="oz" style="font-size:40px;line-height:1.05;color:#fff;margin-top:4px">The Marketing Team</div>
+      <div style="font-size:28px;color:#B9BBE0;margin-top:6px"><span style="text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:${ORANGE}">$1,095/mo</span> separately</div></div>
+    <div style="text-align:right"><div style="font-size:72px;line-height:1;color:#fff">$995<span style="font-size:30px;color:#B9BBE0">/mo</span></div>
+      <div id="p-save" style="display:inline-block;margin-top:10px;background:${ORANGE};color:#fff;font-size:26px;letter-spacing:.04em;padding:6px 16px;border-radius:30px">Save $100/mo</div></div></div>`);
+  s.js.push(`tl.fromTo("#p-bundle", { opacity: 0, y: 80, scale: 0.94, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, ${s.at(17.28) + 0.05});`);
+  s.js.push(`tl.fromTo("#p-save", { scale: 0, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, ${s.at(17.28) + 0.5});`);
+  s.sfx.push([s.at(17.28) + 0.1, "whoosh-short", 0.2], [s.at(17.28) + 0.55, "chime", 0.22]);
   s.html.push(cursor("p-cur"));
-  s.js.push(`cur("p-cur", [[${s.at(16.84) - 0.4}, 760, 1060, 0.4, true], [${s.at(20.39) - 0.35}, 700, 1215, 0.35, true], [8.4, 860, 1330, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 9.2);`);
+  s.js.push(`cur("p-cur", [[${s.at(16.84) - 0.4}, 760, 1010, 0.4, true], [${s.at(20.39) - 0.35}, 700, 1335, 0.35, true], [8.4, 860, 1440, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 9.2);`);
   s.js.push(`tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, ${s.at(16.99)});`);
   s.js.push(`tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, ${s.at(18.1)});`);
   s.js.push(`tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "${ORANGE}", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, ${s.at(18.48)});`);
-  s.html.push(`<div class="row" style="top:1180px"><div id="p-nosale" class="chip" style="position:relative;background:${NAVY};color:#fff;font-family:'Norwester',sans-serif;font-size:40px;letter-spacing:.04em;padding:14px 34px">
+  s.html.push(`<div class="row" style="top:1292px"><div id="p-nosale" class="chip" style="position:relative;background:${NAVY};color:#fff;font-family:'Norwester',sans-serif;font-size:40px;letter-spacing:.04em;padding:14px 34px">
     <svg width="40" height="40" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z" fill="#fff"/><path d="M3 3l18 18" stroke="${ORANGE}" stroke-width="2.6" stroke-linecap="round"/></svg>NO SALES CALLS</div></div>`);
   s.js.push(`pop("#p-nosale", ${s.at(20.39)});`);
-  s.js.push(`out("#p-tag, #p-hl .w, #p-nosale", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);`);
+  s.js.push(`out("#p-tag, #p-hl .w, #p-nosale, #p-bundle", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);`);
   s.sfx.push([s.at(20.39) + 0.05, "click", 0.35], [s.at(16.84) + 0.02, "click", 0.35]);
   scenes.push(s);
 }
