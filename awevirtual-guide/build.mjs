@@ -5,7 +5,7 @@ import path from "node:path";
 
 const OUT = process.argv[2] || ".";
 fs.mkdirSync(path.join(OUT, "compositions"), { recursive: true });
-const W = 1080, H = 1920, TOTAL = 59;
+const W = 1080, H = 1920, TOTAL = 61.82; const SHIFT_FROM = 21.8, SHIFT = 2.82; // new Step 1 recording is 2.82s longer
 const NAVY = "#2C2E79", ORANGE = "#F7873A", INK = "#22255E", GREEN = "#1E9E63";
 
 // ---------- shared css ----------
@@ -61,7 +61,7 @@ function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2
 
 // ---------- scene context ----------
 function makeScene(id, start, end) {
-  const s = { id, start, dur: +(end - start).toFixed(2), html: [], js: [], sfx: [], n: 0 };
+  const s = { id, start: start >= SHIFT_FROM ? +(start + SHIFT).toFixed(2) : start, dur: +(end - start).toFixed(2), html: [], js: [], sfx: [], n: 0 };
   s.at = (abs) => Math.max(0, +(abs - start - 0.06).toFixed(2)); // land a word just before it's heard
   // headline: lines = [[[word, absTime, accent?], ...], ...]
   s.hl = (hid, lines, { top, size = 130, big = false, cls = "hl" } = {}) => {
@@ -160,13 +160,13 @@ const scenes = [];
 }
 // ---------------------------------------------------------------- S4 pick a plan 12.3 to 21.8
 {
-  const s = makeScene("plan", 12.3, 21.8);
+  const s = makeScene("plan", 12.3, 24.62);
   s.tag("p-tag", "STEP 01", 0.1);
-  s.hl("p-hl", [[["Pick", 13.54], ["a", 13.91], ["plan.", 14.0, 1]]], { top: 410, size: 150 });
+  s.hl("p-hl", [[["Pick", 13.5], ["a", 13.88], ["plan.", 13.97, 1]]], { top: 410, size: 150 });
   const svc = [
-    ["Social media management", "From", "$349", "/mo", "#FDEBDD", `<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="${NAVY}" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="${NAVY}" stroke-width="2"/><circle cx="16.6" cy="7.4" r="1.2" fill="${NAVY}"/>`, 14.55],
-    ["Websites", "From", "$247", " to build", "#E9E9F7", `<rect x="3" y="4.5" width="18" height="15" rx="3" fill="none" stroke="${NAVY}" stroke-width="2"/><path d="M3 9h18" stroke="${NAVY}" stroke-width="2"/><circle cx="6.5" cy="6.8" r=".9" fill="${NAVY}"/>`, 15.39],
-    ["Unlimited design", "", "$497", "/mo", "#FDF1D6", `<path d="M5 19l2.5-7.5L15 4l5 5-7.5 7.5Z" fill="none" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13" r="1.8" fill="${NAVY}"/>`, 16.14],
+    ["Social media management", "From", "$349", "/mo", "#FDEBDD", `<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="${NAVY}" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="${NAVY}" stroke-width="2"/><circle cx="16.6" cy="7.4" r="1.2" fill="${NAVY}"/>`, 14.64],
+    ["Websites", "From", "$247", " to build", "#E9E9F7", `<rect x="3" y="4.5" width="18" height="15" rx="3" fill="none" stroke="${NAVY}" stroke-width="2"/><path d="M3 9h18" stroke="${NAVY}" stroke-width="2"/><circle cx="6.5" cy="6.8" r=".9" fill="${NAVY}"/>`, 15.75],
+    ["Unlimited design", "", "$497", "/mo", "#FDF1D6", `<path d="M5 19l2.5-7.5L15 4l5 5-7.5 7.5Z" fill="none" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13" r="1.8" fill="${NAVY}"/>`, 16.53],
   ];
   svc.forEach(([name, pre, price, post, tile, icon], i) => {
     s.html.push(`<div class="card" id="p-c${i}" style="left:150px;top:${610 + i * 150}px;width:780px;height:134px;display:flex;align-items:center;gap:26px;padding:0 30px">
@@ -184,19 +184,19 @@ const scenes = [];
       <div style="font-size:28px;color:#B9BBE0;margin-top:6px"><span style="text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:${ORANGE}">$1,095/mo</span> separately</div></div>
     <div style="text-align:right"><div style="font-size:72px;line-height:1;color:#fff">$995<span style="font-size:30px;color:#B9BBE0">/mo</span></div>
       <div id="p-save" style="display:inline-block;margin-top:10px;background:${ORANGE};color:#fff;font-size:26px;letter-spacing:.04em;padding:6px 16px;border-radius:30px">Save $100/mo</div></div></div>`);
-  s.js.push(`tl.fromTo("#p-bundle", { opacity: 0, y: 80, scale: 0.94, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, ${s.at(17.28) + 0.05});`);
-  s.js.push(`tl.fromTo("#p-save", { scale: 0, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, ${s.at(17.28) + 0.5});`);
-  s.sfx.push([s.at(17.28) + 0.1, "whoosh-short", 0.2], [s.at(17.28) + 0.55, "chime", 0.22]);
+  s.js.push(`tl.fromTo("#p-bundle", { opacity: 0, y: 80, scale: 0.94, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, ${s.at(18.35) + 0.05});`);
+  s.js.push(`tl.fromTo("#p-save", { scale: 0, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, ${s.at(19.27)});`);
+  s.sfx.push([s.at(18.35) + 0.1, "whoosh-short", 0.2], [s.at(19.27) + 0.05, "chime", 0.22]);
   s.html.push(cursor("p-cur"));
-  s.js.push(`cur("p-cur", [[${s.at(16.84) - 0.4}, 760, 1010, 0.4, true], [${s.at(20.39) - 0.35}, 700, 1335, 0.35, true], [8.4, 860, 1440, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 9.2);`);
-  s.js.push(`tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, ${s.at(16.99)});`);
-  s.js.push(`tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, ${s.at(18.1)});`);
-  s.js.push(`tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "${ORANGE}", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, ${s.at(18.48)});`);
+  s.js.push(`cur("p-cur", [[${s.at(17.48) - 0.4}, 760, 1010, 0.4, true], [${s.at(23.55) - 0.35}, 700, 1335, 0.35, true], [11.2, 860, 1440, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 12.02);`);
+  s.js.push(`tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, ${s.at(18.12)});`);
+  s.js.push(`tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, ${s.at(20.3)});`);
+  s.js.push(`tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "${ORANGE}", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, ${s.at(21.24)});`);
   s.html.push(`<div class="row" style="top:1292px"><div id="p-nosale" class="chip" style="position:relative;background:${NAVY};color:#fff;font-family:'Norwester',sans-serif;font-size:40px;letter-spacing:.04em;padding:14px 34px">
     <svg width="40" height="40" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z" fill="#fff"/><path d="M3 3l18 18" stroke="${ORANGE}" stroke-width="2.6" stroke-linecap="round"/></svg>NO SALES CALLS</div></div>`);
-  s.js.push(`pop("#p-nosale", ${s.at(20.39)});`);
-  s.js.push(`out("#p-tag, #p-hl .w, #p-nosale, #p-bundle", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);`);
-  s.sfx.push([s.at(20.39) + 0.05, "click", 0.35], [s.at(16.84) + 0.02, "click", 0.35]);
+  s.js.push(`pop("#p-nosale", ${s.at(23.55)});`);
+  s.js.push(`out("#p-tag, #p-hl .w, #p-nosale, #p-bundle", 12.02, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 12.02);`);
+  s.sfx.push([s.at(23.55) + 0.05, "click", 0.35], [s.at(17.48) + 0.02, "click", 0.35]);
   scenes.push(s);
 }
 // ---------------------------------------------------------------- S5 brand 21.8 to 29.1
@@ -302,7 +302,7 @@ const scenes = [];
 }
 // ---------------------------------------------------------------- S9 end 51.6 to 59
 {
-  const s = makeScene("end", 51.6, TOTAL);
+  const s = makeScene("end", 51.6, 59);
   s.html.push(`<div class="row" style="top:470px"><img id="e-logo" src="assets/logo-full.png" style="width:600px"/></div>`);
   s.js.push(`tl.fromTo("#e-logo", { opacity: 0, scale: 0.7, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.0);`);
   s.lead("e-lead", [["See", 51.68], ["every", 52.39], ["plan", 52.53], ["at", 52.95]], 690);
@@ -389,7 +389,7 @@ fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${TOTAL}" data-width="${W}" data-height="${H}">
       <div id="bg" data-composition-id="bg" data-composition-src="compositions/bg.html" data-start="0" data-duration="${TOTAL}" data-track-index="0" data-track-kind="graphics" data-width="${W}" data-height="${H}"></div>
       ${hosts.join("\n      ")}
-      <audio id="voiceover" class="clip" src="assets/vo/voiceover.wav" data-start="0" data-duration="56.8" data-track-index="2" data-volume="1"></audio>
+      <audio id="voiceover" class="clip" src="assets/vo/voiceover.wav" data-start="0" data-duration="59.63" data-track-index="2" data-volume="1"></audio>
       ${audio.join("\n      ")}
     </div>
     <script>

@@ -77,23 +77,23 @@ function cur(id, moves) {
 function press(sel, t) { tl.to(sel, { scale: 0.92, duration: 0.07, ease: "power2.in" }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.07); }
 
     pop("#p-tag", 0.1);
-    wIn("#p-hl-w0", 1.18, false);
-    wIn("#p-hl-w1", 1.55, false);
-    wIn("#p-hl-w2", 1.64, false);
-    tl.fromTo("#p-c0", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 2.19);
+    wIn("#p-hl-w0", 1.14, false);
+    wIn("#p-hl-w1", 1.52, false);
+    wIn("#p-hl-w2", 1.61, false);
+    tl.fromTo("#p-c0", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 2.28);
     tl.set("#p-ring0", { opacity: 0 }, 0);
-    tl.fromTo("#p-c1", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.03);
+    tl.fromTo("#p-c1", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.39);
     tl.set("#p-ring1", { opacity: 0 }, 0);
-    tl.fromTo("#p-c2", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.78);
+    tl.fromTo("#p-c2", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 4.17);
     tl.set("#p-ring2", { opacity: 0 }, 0);
-    tl.fromTo("#p-bundle", { opacity: 0, y: 80, scale: 0.94, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 4.97);
-    tl.fromTo("#p-save", { scale: 0, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, 5.42);
-    cur("p-cur", [[4.08, 760, 1010, 0.4, true], [7.68, 700, 1335, 0.35, true], [8.4, 860, 1440, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 9.2);
-    tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, 4.63);
-    tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, 5.74);
-    tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "#F7873A", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, 6.12);
-    pop("#p-nosale", 8.03);
-    out("#p-tag, #p-hl .w, #p-nosale, #p-bundle", 9.2, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 9.2);
+    tl.fromTo("#p-bundle", { opacity: 0, y: 80, scale: 0.94, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 6.04);
+    tl.fromTo("#p-save", { scale: 0, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, 6.91);
+    cur("p-cur", [[4.72, 760, 1010, 0.4, true], [10.84, 700, 1335, 0.35, true], [11.2, 860, 1440, 0.5, false]]); tl.to("#p-cur", { opacity: 0, duration: 0.15 }, 12.02);
+    tl.fromTo("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", stagger: 0.08, immediateRender: false }, 5.76);
+    tl.to("#p-ring0, #p-ring1, #p-ring2", { opacity: 0, duration: 0.3 }, 7.94);
+    tl.to("#p-pr0, #p-pr1, #p-pr2", { scale: 1.12, color: "#F7873A", duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, 8.88);
+    pop("#p-nosale", 11.19);
+    out("#p-tag, #p-hl .w, #p-nosale, #p-bundle", 12.02, 0.2); tl.to("#p-c0, #p-c1, #p-c2", { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.03 }, 12.02);
     window.__timelines["plan"] = tl;
   </script>
 </template>
