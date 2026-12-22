@@ -8,3 +8,10 @@ awevirtual-hero/node_modules/
 awevirtual-guide/.hyperframes/
 awevirtual-guide/renders/
 awevirtual-guide/node_modules/
+ai-label-reel/.hyperframes/
+ai-label-reel/renders/
+ai-label-reel/node_modules/
+ai-label-reel/.media/
+# Source footage and voice stay local until the owner approves uploading them
+ai-label-reel/assets/cut.mp4
+ai-label-reel/assets/voice.wav

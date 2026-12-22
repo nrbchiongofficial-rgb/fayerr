@@ -1,0 +1,30 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+.node{position:absolute;top:58px;width:264px;display:flex;flex-direction:column;align-items:center;gap:24px;font-size:35px;font-weight:700;white-space:nowrap}#path-a{left:24px}#path-b{right:24px}
+#path-svg{position:absolute;left:268px;top:68px}#path-l{fill:none;stroke:var(--lime);stroke-width:8;stroke-linecap:round;stroke-dasharray:100 200}
+#path-x{position:absolute;left:377px;top:55px;width:86px;height:86px;border-radius:50%;background:var(--orange);color:#1B0C02;display:flex;align-items:center;justify-content:center}</style>
+<div id="root" data-composition-id="path" data-width="1080" data-height="1920">
+<div class="card" id="path-card"><div class="node" id="path-a"><svg class="ico"  width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg><span>New customers</span></div>
+<svg id="path-svg" viewBox="0 0 300 60" width="300" height="60"><path id="path-l" d="M8 30H292" pathLength="100"/></svg><div id="path-x"><svg class="ico"  width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></div>
+<div class="node" id="path-b"><svg class="ico"  width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></svg><span>Your business</span></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=12.286;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#path-card",12.286,{duration:.28});tl.fromTo("#path-l",{strokeDashoffset:100},{strokeDashoffset:50,duration:0.743,ease:"power2.out",autoRound:false},at(12.607));
+inn("#path-x",13.35,{y:0,duration:.24});tl.to("#path-b",{opacity:.32,filter:"blur(3px)",duration:.4,ease:"power2.inOut"},at(13.671));out("#path-card",14.1333);
+tl.set({},{},1.847);
+window.__timelines=window.__timelines||{};window.__timelines["path"]=tl;
+})();
+</script>
+</template>

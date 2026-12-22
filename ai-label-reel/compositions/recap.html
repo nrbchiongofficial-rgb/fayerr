@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#rec-card{padding:26px 34px}#rec-h{justify-content:space-between;height:60px;font-size:46px}#rec-m{gap:14px;font-size:30px;font-weight:600;color:#D5DBEE}#rec-g{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.bx{height:166px;border-radius:24px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.22);display:flex;align-items:center;gap:18px;padding:0 20px}.ci{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;color:#070D22}.a{font-size:35px;white-space:nowrap}.tag{display:inline-block;margin-top:14px;padding:8px 16px;border-radius:99px;font-size:28px;font-weight:660;white-space:nowrap;color:#070D22;letter-spacing:-.01em}
+#rec-y .ci,#rec-y .tag{background:var(--lime)}#rec-n .ci,#rec-n .tag{background:var(--orange)}</style>
+<div id="root" data-composition-id="recap" data-width="1080" data-height="1920">
+<div class="card" id="rec-card"><div class="row" id="rec-h"><span class="t">Remember</span><span class="row" id="rec-m"><img class="logo" src="assets/brand/meta.svg" alt="Meta" style="height:42px;width:42px">Meta’s word</span></div>
+<div id="rec-g"><div class="bx" id="rec-y"><div class="ci"><svg class="ico"  width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></div><div><div class="t a">AI label on</div><div class="tag">Won’t hurt reach</div></div></div><div class="bx" id="rec-n"><div class="ci"><svg class="ico"  width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></div><div><div class="t a">No AI label</div><div class="tag">Can lose reach</div></div></div></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=18.733;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#rec-card",18.7333,{duration:.28});inn("#rec-y",19.516);inn("#rec-n",19.927);out("#rec-card",21.4333);
+tl.set({},{},2.7);
+window.__timelines=window.__timelines||{};window.__timelines["recap"]=tl;
+})();
+</script>
+</template>

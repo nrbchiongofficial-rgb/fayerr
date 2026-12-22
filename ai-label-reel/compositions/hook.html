@@ -1,0 +1,34 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#hook-lead{gap:16px;font-size:33px;font-weight:560;color:#D5DBEE}#hook-q{margin-top:14px;white-space:nowrap;font-size:74px;line-height:86px;font-weight:840;letter-spacing:-.025em}.w{display:inline-block}
+#hook-w1,#hook-w2{color:var(--lime)}</style>
+<div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+<div class="card" id="hook-card">
+<div class="row" id="hook-lead"><img class="logo" src="assets/brand/instagram.svg" alt="Instagram" style="height:38px;width:38px"><span>Read this before your next post</span></div>
+<div id="hook-q" class="t"><div><span class="w" id="hook-w0">Using</span> <span class="w" id="hook-w1">AI</span> <span class="w" id="hook-w2">photos</span></div><div><span class="w" id="hook-w3">for</span> <span class="w" id="hook-w4">your</span> <span class="w" id="hook-w5">business?</span></div></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=0;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+tl.fromTo("#hook-w0",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(0.033));
+tl.fromTo("#hook-w1",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(0.396));
+tl.fromTo("#hook-w2",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(0.719));
+tl.fromTo("#hook-w3",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(1.123));
+tl.fromTo("#hook-w4",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(1.264));
+tl.fromTo("#hook-w5",{opacity:0,y:-22,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.26,ease:"power3.out"},at(1.426));
+out("#hook-card",2.79);
+tl.set({},{},2.79);
+window.__timelines=window.__timelines||{};window.__timelines["hook"]=tl;
+})();
+</script>
+</template>

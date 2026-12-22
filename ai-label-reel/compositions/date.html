@@ -1,0 +1,25 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#date-chip{position:absolute;left:210px;width:660px;top:352px;height:116px;border-radius:30px;background:rgba(7,13,34,.88);border:1.5px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:space-between;padding:0 40px}#date-l{font-size:33px;font-weight:560;color:#D5DBEE}#date-v{font-size:46px;color:var(--lime)}</style>
+<div id="root" data-composition-id="date" data-width="1080" data-height="1920">
+<div id="date-chip"><span id="date-l">In effect since</span><span id="date-v" class="t">December 2</span></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=5.144;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#date-chip",5.144);inn("#date-v",5.254);out("#date-chip",6.836);
+tl.set({},{},1.692);
+window.__timelines=window.__timelines||{};window.__timelines["date"]=tl;
+})();
+</script>
+</template>
