@@ -69,8 +69,8 @@ f'inn("#hiding-card",{swap},{{duration:.28}});inn("#hiding-b",{h+.06});\n'+"".jo
 sfx("pop",h,.2,.72); pass
 
 # ---- 3 lower third, carries the spoken line itself
-scene("rika",LS(2),LE(2)-LS(2),'''<div id="rika-card"><div id="rika-bar"></div><div><div id="rika-s">This is</div><div id="rika-n" class="t">Rika</div></div></div>''',
-f'inn("#rika-card",{LS(2)},{{duration:.26}});tl.fromTo("#rika-bar",{{scaleY:0}},{{scaleY:1,duration:.3,ease:"power3.out"}},at({LS(2)+.05}));inn("#rika-n",{W("Rika")-.08},{{duration:.24}});',
+scene("rika",LS(2),LE(2)-LS(2),'''<div id="rika-card"><div id="rika-bar"></div><div><div id="rika-s">This is</div><div id="rika-n" class="t">Rica</div></div></div>''',
+f'inn("#rika-card",{LS(2)},{{duration:.26}});tl.fromTo("#rika-bar",{{scaleY:0}},{{scaleY:1,duration:.3,ease:"power3.out"}},at({LS(2)+.05}));inn("#rika-n",{W("Rica")-.08},{{duration:.24}});',
 '''#rika-card{position:absolute;left:120px;top:1392px;width:420px;height:178px;display:flex;align-items:center;gap:26px;padding:26px 36px;border-radius:30px;background:rgba(7,13,34,.74);border:1.5px solid rgba(255,255,255,.24);backdrop-filter:blur(22px)}
 #rika-bar{width:8px;height:112px;border-radius:8px;background:var(--lime);transform-origin:50% 100%}#rika-s{font-size:32px;font-weight:540;color:#D5DBEE}#rika-n{font-size:76px;line-height:80px}''')
 sfx("pop",LS(2)+.05,.16,.72)
