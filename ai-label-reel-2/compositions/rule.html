@@ -1,0 +1,27 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+.r{gap:16px;height:104px}.pill{height:104px;display:flex;align-items:center;justify-content:center;gap:16px;border-radius:24px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.26);font-size:34px;font-weight:680;white-space:nowrap}#ru-a{flex:1}#ru-b{flex:2.35}
+.r2{margin-top:20px;height:104px;border-radius:24px;background:var(--lime);color:#070D22;justify-content:center;gap:20px;font-size:52px;white-space:nowrap}</style>
+<div id="root" data-composition-id="rule" data-width="1080" data-height="1920">
+<div class="card" id="ru-card"><div class="row r"><div class="pill" id="ru-a">AI image</div><div class="op" id="ru-p"><svg class="ico"  width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></div><div class="pill" id="ru-b"><svg class="ico"  width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /> <circle cx="12" cy="13" r="3" /></svg>Looks like a real photo</div></div>
+<div class="row r2" id="ru-r"><svg class="ico"  width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /> <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></svg><span class="t">Label it</span></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=4.042;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#ru-card",4.042,{duration:.26});inn("#ru-a",4.101999999999999);inn("#ru-p",4.644);inn("#ru-b",4.704);inn("#ru-r",5.898);out("#ru-card",6.4333);
+tl.set({},{},2.391);
+window.__timelines=window.__timelines||{};window.__timelines["rule"]=tl;
+})();
+</script>
+</template>

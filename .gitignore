@@ -15,3 +15,9 @@ ai-label-reel/.media/
 # Source footage and voice stay local until the owner approves uploading them
 ai-label-reel/assets/cut.mp4
 ai-label-reel/assets/voice.wav
+ai-label-reel-2/.hyperframes/
+ai-label-reel-2/renders/
+ai-label-reel-2/node_modules/
+ai-label-reel-2/.media/
+ai-label-reel-2/assets/cut.mp4
+ai-label-reel-2/assets/voice.wav

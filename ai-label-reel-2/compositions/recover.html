@@ -1,0 +1,25 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#rc-row{height:100%;justify-content:space-between}.nd{width:214px;display:flex;flex-direction:column;align-items:center;gap:24px;font-size:31px;font-weight:700;white-space:nowrap;letter-spacing:-.01em}.ci{width:124px;height:124px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.14)}#rc-a .ci{background:var(--orange);color:#1B0C02}#rc-c .ci{background:var(--lime);color:#070D22}.ar{margin-bottom:60px;color:#8FA6E8}</style>
+<div id="root" data-composition-id="recover" data-width="1080" data-height="1920">
+<div class="card" id="rc-card"><div class="row" id="rc-row"><div class="nd" id="rc-a"><div class="ci"><svg class="ico"  width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></div><span>Post flagged</span></div><div class="ar" id="rc-1"><svg class="ico"  width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></div><div class="nd" id="rc-b"><div class="ci"><svg class="ico"  width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /> <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></svg></div><span>Add the label</span></div><div class="ar" id="rc-2"><svg class="ico"  width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></div><div class="nd" id="rc-c"><div class="ci"><svg class="ico"  width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /></svg></div><span>Can come back</span></div></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=17.033;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#rc-card",17.0333,{duration:.26});inn("#rc-a",17.773);inn("#rc-1",18.684);inn("#rc-b",18.754);inn("#rc-2",19.797);inn("#rc-c",20.108999999999998);out("#rc-card",21.5667);
+tl.set({},{},4.533);
+window.__timelines=window.__timelines||{};window.__timelines["recover"]=tl;
+})();
+</script>
+</template>

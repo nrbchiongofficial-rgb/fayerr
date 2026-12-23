@@ -1,0 +1,27 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#st-card{padding:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.st{position:relative;border-radius:24px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.22);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:24px;padding-bottom:26px;font-size:29px;font-weight:700;white-space:nowrap;letter-spacing:-.01em}.nb{position:absolute;left:18px;top:14px;font-size:36px;color:var(--lime)}
+#st-tg{position:relative;width:144px;height:78px;border-radius:99px;background:rgba(255,255,255,.24);overflow:hidden}#st-on{position:absolute;inset:0;background:var(--lime)}#st-k{position:absolute;left:8px;top:8px;width:62px;height:62px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}</style>
+<div id="root" data-composition-id="steps" data-width="1080" data-height="1920">
+<div class="card" id="st-card"><div class="st" id="st-1"><div class="nb t">01</div><svg class="ico"  width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg><span>Before you share</span></div><div class="st" id="st-2"><div class="nb t">02</div><svg class="ico"  width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /> <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></svg><span>Add AI label</span></div><div class="st" id="st-3"><div class="nb t">03</div><div id="st-tg"><div id="st-on"></div><div id="st-k"><svg class="ico" id="st-c" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#070D22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></div></div><span>Turn it on</span></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=12.133;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+inn("#st-card",12.1333,{duration:.26});inn("#st-1",12.183300000000001);inn("#st-2",13.115);inn("#st-3",14.839);
+tl.fromTo("#st-k",{x:0},{x:64,duration:.24,ease:"power3.inOut"},at(15.227));tl.fromTo("#st-on",{opacity:0},{opacity:1,duration:.18},at(15.287));tl.fromTo("#st-c",{opacity:0},{opacity:1,duration:.12},at(15.387));out("#st-card",16.384);
+tl.set({},{},4.251);
+window.__timelines=window.__timelines||{};window.__timelines["steps"]=tl;
+})();
+</script>
+</template>

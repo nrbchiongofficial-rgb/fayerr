@@ -1,0 +1,38 @@
+<template>
+<style>
+@font-face{font-family:"Archivo Arena";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{position:absolute;inset:0;font-family:"Archivo Arena",sans-serif;color:#fff;--navy:#070D22;--lime:#D7F25C;--orange:#FF8A3D}
+.ico{display:block;flex:none}.logo{display:block;flex:none}
+.card{position:absolute;left:120px;width:840px;top:288px;height:300px;border-radius:36px;padding:34px 40px;background:rgba(7,13,34,.86);border:1.5px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 18px 50px rgba(4,8,24,.35)}
+.row{display:flex;align-items:center}
+.t{font-weight:780;font-stretch:108%;letter-spacing:-.01em}
+#end-bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1000px at 50% 46%,#1C3478 0%,#0E1B45 45%,#070D22 100%)}#end-in{position:absolute;left:0;right:0;top:400px;display:flex;flex-direction:column;align-items:center}
+#end-i{width:200px;height:200px;border-radius:50%;border:4px solid var(--lime);display:flex;align-items:center;justify-content:center}#end-t{margin-top:44px;font-size:132px;line-height:142px;font-weight:860;letter-spacing:-.035em;white-space:nowrap}#end-t span{display:inline-block}
+#end-dm{margin-top:44px;width:720px;height:140px;border-radius:99px;background:rgba(255,255,255,.1);border:2.5px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:space-between;padding:0 18px 0 52px}#end-k{font-size:68px;letter-spacing:.02em;color:var(--lime)}#end-k i{font-style:normal}#end-snd{position:relative;width:104px;height:104px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;color:#fff}#end-lit{position:absolute;inset:0;border-radius:50%;background:var(--lime)}#end-snd svg{position:relative}
+#end-s{margin-top:30px;font-size:46px;font-weight:560;color:#D5DBEE}#end-b{position:relative;margin-top:70px;width:600px;height:136px;border-radius:99px;background:#D7F25C;color:#070D22;font-size:50px;font-weight:780}.bt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:22px;white-space:nowrap}</style>
+<div id="root" data-composition-id="end" data-width="1080" data-height="1920">
+<div id="end-bg"><svg width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#8FA6E8"><g opacity=".2" stroke-width="2"><ellipse cx="540" cy="1920" rx="420" ry="190"/><ellipse cx="540" cy="1920" rx="720" ry="330"/><ellipse cx="540" cy="1920" rx="1060" ry="490"/></g></svg></div>
+<div id="end-in"><div id="end-i"><svg class="ico"  width="104" height="104" viewBox="0 0 24 24" fill="none" stroke="#D7F25C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></div><div id="end-t" class="t"><span id="end-w1">Message</span> <span id="end-w2">me</span></div>
+<div id="end-dm"><span id="end-k" class="t"><i id="end-c0">L</i><i id="end-c1">A</i><i id="end-c2">B</i><i id="end-c3">E</i><i id="end-c4">L</i></span><span id="end-snd"><b id="end-lit"></b><svg class="ico"  width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg></span></div><div id="end-s">and I’ll check your posts</div>
+<div id="end-b"><span class="bt" id="end-b1"><svg class="ico"  width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg>Follow for more</span><span class="bt" id="end-b2"><svg class="ico"  width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>Following</span></div></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});const S=22.64;const at=t=>Math.max(0,t-S);
+const inn=(q,t,o={})=>tl.fromTo(q,{opacity:0,y:18,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.34,ease:"power3.out",...o},at(t));
+const out=(q,t)=>tl.to(q,{opacity:0,filter:"blur(8px)",duration:.2,ease:"power2.in"},at(t)-.2);
+tl.fromTo("#end-bg",{opacity:0},{opacity:1,duration:0.42,ease:"power2.inOut"},0);
+const bl=(q,t,d)=>tl.fromTo(q,{opacity:0,filter:"blur(14px)"},{opacity:1,filter:"blur(0px)",duration:d,ease:"power3.out"},at(t));
+bl("#end-i",23.011000000000003,.36);bl("#end-w1",23.051000000000002,.3);bl("#end-w2",23.483,.24);inn("#end-dm",23.573);
+for(let i=0;i<5;i++)tl.fromTo("#end-c"+i,{opacity:0},{opacity:1,duration:.03},at(1.498+i*.085));
+tl.fromTo("#end-lit",{opacity:0},{opacity:1,duration:.2},at(2.118));tl.to("#end-snd",{color:"#070D22",duration:.2},at(2.118));
+inn("#end-s",24.537);inn("#end-b",25.566666666666666,{duration:.42});
+tl.to("#end-b",{scale:.96,duration:.1,ease:"power2.out"},at(26.816666666666666));tl.to("#end-b",{scale:1,duration:.26,ease:"power3.out"},at(26.916666666666668));
+tl.to("#end-b1",{opacity:0,duration:.14},at(26.916666666666668));tl.fromTo("#end-b2",{opacity:0},{opacity:1,duration:.2},at(26.996666666666666));tl.to("#end-b",{backgroundColor:"#FFFFFF",duration:.2},at(26.916666666666668));
+tl.set({},{},5.727);
+window.__timelines=window.__timelines||{};window.__timelines["end"]=tl;
+})();
+</script>
+</template>
