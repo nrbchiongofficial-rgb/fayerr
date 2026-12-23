@@ -1,0 +1,96 @@
+<template>
+<style>
+@font-face{font-family:'Orbitron TTP';src:url('assets/fonts/orbitron.woff2') format('woff2');font-weight:400 900;font-display:block}
+@font-face{font-family:'Manrope TTP';src:url('assets/fonts/manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-700.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Caveat TTP';src:url('assets/fonts/caveat.woff2') format('woff2');font-weight:700;font-display:block}
+#root{position:absolute;inset:0;width:1080px;height:1350px;overflow:hidden;font-family:'Manrope TTP',sans-serif;color:#011E46}
+#root *{box-sizing:border-box;margin:0;padding:0}
+#pg{position:absolute;inset:0;background:#fff;transform-origin:0 50%;will-change:transform}
+.win{position:absolute;left:84px;top:420px;width:996px;height:822px;overflow:hidden;border-radius:34px 0 0 34px}
+.brk{position:absolute;left:84px;top:420px;width:996px;height:822px;clip-path:inset(-230px 0 0 0 round 0 0 0 34px)}
+.cam{position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:0 0;will-change:transform}
+.ui{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#F6F8F8}
+.fly{position:absolute;inset:0;perspective:1866px;perspective-origin:50% 60%}
+.c3{position:absolute;will-change:transform;transform-style:preserve-3d}
+.k{background:#fff;border-radius:24px;box-shadow:0 1px 2px rgba(1,30,70,.10),0 10px 22px rgba(1,30,70,.14),0 38px 70px -18px rgba(1,30,70,.42)}
+.hl{position:absolute;inset:0;border-radius:inherit;border:5px solid #4FB329;opacity:0;pointer-events:none}
+.hd1{position:absolute;left:92px;top:78px;width:960px;font-family:'Orbitron TTP';font-weight:800;font-feature-settings:'ss01','ss02','salt';line-height:1.09;white-space:nowrap}
+.hd1 .ln{display:block;overflow:hidden;padding:2px 0}.hd1 .ln>span{display:inline-block;will-change:transform}.g{color:#4FB329}
+.rl{position:absolute;left:96px;width:112px;height:9px;background:#4FB329;transform-origin:0 50%}
+.sb{position:absolute;left:96px;font-family:'Arial TTP';font-weight:700;font-size:33px;letter-spacing:-.01em;white-space:nowrap}
+.cur{position:absolute;left:0;top:0;width:66px;height:66px;filter:drop-shadow(0 6px 8px rgba(1,30,70,.45));will-change:transform}
+.rp{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;border:7px solid #4FB329;opacity:0}
+.num{font-family:'Orbitron TTP';font-weight:800;font-variant-numeric:tabular-nums}
+.pl{position:absolute;width:0;height:0}.pl>*{position:absolute}.pl .dt{left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#4FB329;border:4px solid #fff;box-shadow:0 3px 8px rgba(1,30,70,.4)}.pl .st{left:-2px;bottom:8px;width:4px;background:#fff;box-shadow:0 0 5px rgba(1,30,70,.45);transform-origin:50% 100%}.pl .tx{white-space:nowrap;background:#fff;color:#011E46;font-weight:700;font-size:36px;line-height:1;letter-spacing:-.02em;padding:17px 26px 19px;border-radius:18px;box-shadow:0 2px 4px rgba(1,30,70,.15),0 14px 26px -4px rgba(1,30,70,.42)}.pl.on .tx{background:#4FB329;color:#011E46}.pl.nv .tx{background:#011E46;color:#fff}</style>
+<div id="root" data-composition-id="profit" data-width="1080" data-height="1350" data-duration="5.8">
+<div id="pg"><div class="hd1" id="h3" data-layout-allow-overlap style="top:176px"><span class="ln" style="font-size:84px"><span id="h3-0">KNOW YOUR</span></span><span class="ln g" style="font-size:84px"><span id="h3-1">REAL PROFIT.</span></span></div><div class="win"><div class="cam" id="c3"><img src="assets/render/C_trucks.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="full" src="assets/render/C_full.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="gold" src="assets/render/C_profit.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="a0" src="assets/render/C_all0.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="k0" src="assets/render/C_cost0.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="a1" src="assets/render/C_all1.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="k1" src="assets/render/C_cost1.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="a2" src="assets/render/C_all2.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="k2" src="assets/render/C_cost2.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><div class="pl " id="p-s" style="left:531.835px;top:518.369px" data-layout-allow-overflow><i class="st" style="height:76px"></i><i class="dt"></i><div class="c3" style="left:0px;bottom:80px;transform:translateX(-50%)"><div class="tx" id="p-s-t"><div class="hl"></div>Sales</div></div></div><div class="pl nv" id="p-c" style="left:531.835px;top:518.369px" data-layout-allow-overflow><i class="st" style="height:76px"></i><i class="dt"></i><div class="c3" style="left:0px;bottom:80px;transform:translateX(-50%)"><div class="tx" id="p-c-t"><div class="hl"></div>Costs</div></div></div><div class="pl on" id="p-g" style="left:531.518px;top:562.269px" data-layout-allow-overflow><i class="st" style="height:84px"></i><i class="dt"></i><div class="c3" style="left:0px;bottom:88px;transform:translateX(-50%)"><div class="tx" id="p-g-t"><div class="hl"></div>Gross profit</div></div></div><div class="pl on" id="t1" style="left:837.069px;top:418.066px" data-layout-allow-overflow><i class="st" style="height:70px"></i><i class="dt"></i><div class="c3" style="left:-40px;bottom:74px;transform:translateX(-50%)"><div class="tx" id="t1-t"><div class="hl"></div>Gross profit</div></div></div><div class="pl on" id="t0" style="left:388.551px;top:312.349px" data-layout-allow-overflow><i class="st" style="height:70px"></i><i class="dt"></i><div class="c3" style="left:60px;bottom:74px;transform:translateX(-50%)"><div class="tx" id="t0-t"><div class="hl"></div>Gross profit</div></div></div></div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+const money = (el, to, t, d, dec, pre = "$", post = "") => { const o = { v: 0 }, n = document.querySelector('[data-composition-id="profit"] ' + el); const f = () => { n.textContent = pre + o.v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; }; tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power3.out", onUpdate: f }, t); };
+tl.fromTo("#pg", { xPercent: 100 }, { xPercent: 0, duration: .55, ease: "expo.out" }, 0);
+tl.set("#c3", {"x":0,"y":0,"scale":1.04}, 0);
+tl.to("#c3", { ...{"x":-1.554,"y":0,"scale":1.063}, duration: 0.43, ease: "none" }, 0);
+tl.to("#c3", { ...{"x":-200.406,"y":-268.284,"scale":1.42}, duration: 0.8, ease: "power3.inOut" }, 0.43);
+tl.to("#c3", { ...{"x":-215.771,"y":-283.228,"scale":1.451}, duration: 1.86, ease: "none" }, 1.23);
+tl.to("#c3", { ...{"x":0,"y":0,"scale":1}, duration: 0.95, ease: "power3.inOut" }, 3.09);
+tl.to("#c3", { ...{"x":-10.956,"y":0,"scale":1.022}, duration: 1.76, ease: "none" }, 4.04);
+tl.fromTo("#h3-0", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.32);
+tl.fromTo("#h3-1", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.76);
+tl.fromTo("#a2", { opacity: 0 }, { opacity: 1, duration: 0.04 }, 1.02);
+tl.fromTo("#a2", { y: -420 }, { y: 0, duration: .42, ease: "power2.in" }, 1);
+tl.fromTo("#a1", { opacity: 0 }, { opacity: 1, duration: 0.04 }, 1.12);
+tl.fromTo("#a1", { y: -460 }, { y: 0, duration: .42, ease: "power2.in" }, 1.1);
+tl.fromTo("#a0", { opacity: 0 }, { opacity: 1, duration: 0.04 }, 1.22);
+tl.fromTo("#a0", { y: -500 }, { y: 0, duration: .42, ease: "power2.in" }, 1.2);
+tl.fromTo("#full", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 1.68);
+tl.to("#a0", { opacity: 0, duration: 0.04 }, 1.78);
+tl.to("#a1", { opacity: 0, duration: 0.04 }, 1.78);
+tl.to("#a2", { opacity: 0, duration: 0.04 }, 1.78);
+tl.fromTo("#p-s .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 1.24);
+tl.fromTo("#p-s .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 1.3);
+tl.fromTo("#p-s-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 1.36);
+tl.to("#p-s", { opacity: 0, duration: .14 }, 1.84);
+tl.fromTo("#k0", { opacity: 0 }, { opacity: 1, duration: .02 }, 1.86);
+tl.fromTo("#k1", { opacity: 0 }, { opacity: 1, duration: .02 }, 1.86);
+tl.fromTo("#k2", { opacity: 0 }, { opacity: 1, duration: .02 }, 1.86);
+tl.fromTo("#gold", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 1.88);
+tl.fromTo("#p-c .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 1.84);
+tl.fromTo("#p-c .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 1.9);
+tl.fromTo("#p-c-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 1.96);
+tl.to("#k0", { y: -62, duration: .34, ease: "back.out(1.7)" }, 1.9);
+tl.to("#k0", { x: 900, y: -240, rotation: 24, transformOrigin: "50% 50%", duration: .5, ease: "power3.in" }, 2.34);
+tl.to("#k1", { y: -62, duration: .34, ease: "back.out(1.7)" }, 1.9);
+tl.to("#k1", { x: 900, y: -240, rotation: 24, transformOrigin: "50% 50%", duration: .5, ease: "power3.in" }, 2.34);
+tl.to("#k2", { y: -62, duration: .34, ease: "back.out(1.7)" }, 1.9);
+tl.to("#k2", { x: 900, y: -240, rotation: 24, transformOrigin: "50% 50%", duration: .5, ease: "power3.in" }, 2.34);
+tl.to("#p-c", { y: -62, duration: .34, ease: "back.out(1.7)" }, 1.9);
+tl.to("#p-c", { x: 900, y: -240, duration: .5, ease: "power3.in" }, 2.34);
+tl.fromTo("#p-g .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 2.7);
+tl.fromTo("#p-g .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 2.76);
+tl.fromTo("#p-g-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 2.82);
+tl.to("#p-g-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 3.3);
+tl.to("#p-g-t .hl", { opacity: 1, duration: .12 }, 3.3);
+tl.to("#p-g-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 3.89);
+tl.to("#p-g-t .hl", { opacity: 0, duration: .2 }, 3.89);
+tl.fromTo("#t1 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 3.64);
+tl.fromTo("#t1 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 3.7);
+tl.fromTo("#t1-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 3.76);
+tl.fromTo("#t0 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 3.84);
+tl.fromTo("#t0 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 3.9);
+tl.fromTo("#t0-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 3.96);
+tl.to("#t1-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.25);
+tl.to("#t1-t .hl", { opacity: 1, duration: .12 }, 4.25);
+tl.to("#t1-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 4.53);
+tl.to("#t1-t .hl", { opacity: 0, duration: .2 }, 4.53);
+tl.to("#t0-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.45);
+tl.to("#t0-t .hl", { opacity: 1, duration: .12 }, 4.45);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["profit"] = tl;
+})();
+</script>
+</template>

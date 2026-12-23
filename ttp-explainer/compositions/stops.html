@@ -1,0 +1,84 @@
+<template>
+<style>
+@font-face{font-family:'Orbitron TTP';src:url('assets/fonts/orbitron.woff2') format('woff2');font-weight:400 900;font-display:block}
+@font-face{font-family:'Manrope TTP';src:url('assets/fonts/manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-700.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Caveat TTP';src:url('assets/fonts/caveat.woff2') format('woff2');font-weight:700;font-display:block}
+#root{position:absolute;inset:0;width:1080px;height:1350px;overflow:hidden;font-family:'Manrope TTP',sans-serif;color:#011E46}
+#root *{box-sizing:border-box;margin:0;padding:0}
+#pg{position:absolute;inset:0;background:#fff;transform-origin:0 50%;will-change:transform}
+.win{position:absolute;left:84px;top:420px;width:996px;height:822px;overflow:hidden;border-radius:34px 0 0 34px}
+.brk{position:absolute;left:84px;top:420px;width:996px;height:822px;clip-path:inset(-230px 0 0 0 round 0 0 0 34px)}
+.cam{position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:0 0;will-change:transform}
+.ui{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#F6F8F8}
+.fly{position:absolute;inset:0;perspective:1866px;perspective-origin:50% 60%}
+.c3{position:absolute;will-change:transform;transform-style:preserve-3d}
+.k{background:#fff;border-radius:24px;box-shadow:0 1px 2px rgba(1,30,70,.10),0 10px 22px rgba(1,30,70,.14),0 38px 70px -18px rgba(1,30,70,.42)}
+.hl{position:absolute;inset:0;border-radius:inherit;border:5px solid #4FB329;opacity:0;pointer-events:none}
+.hd1{position:absolute;left:92px;top:78px;width:960px;font-family:'Orbitron TTP';font-weight:800;font-feature-settings:'ss01','ss02','salt';line-height:1.09;white-space:nowrap}
+.hd1 .ln{display:block;overflow:hidden;padding:2px 0}.hd1 .ln>span{display:inline-block;will-change:transform}.g{color:#4FB329}
+.rl{position:absolute;left:96px;width:112px;height:9px;background:#4FB329;transform-origin:0 50%}
+.sb{position:absolute;left:96px;font-family:'Arial TTP';font-weight:700;font-size:33px;letter-spacing:-.01em;white-space:nowrap}
+.cur{position:absolute;left:0;top:0;width:66px;height:66px;filter:drop-shadow(0 6px 8px rgba(1,30,70,.45));will-change:transform}
+.rp{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;border:7px solid #4FB329;opacity:0}
+.num{font-family:'Orbitron TTP';font-weight:800;font-variant-numeric:tabular-nums}
+.pl{position:absolute;width:0;height:0}.pl>*{position:absolute}.pl .dt{left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#4FB329;border:4px solid #fff;box-shadow:0 3px 8px rgba(1,30,70,.4)}.pl .st{left:-2px;bottom:8px;width:4px;background:#fff;box-shadow:0 0 5px rgba(1,30,70,.45);transform-origin:50% 100%}.pl .tx{white-space:nowrap;background:#fff;color:#011E46;font-weight:700;font-size:36px;line-height:1;letter-spacing:-.02em;padding:17px 26px 19px;border-radius:18px;box-shadow:0 2px 4px rgba(1,30,70,.15),0 14px 26px -4px rgba(1,30,70,.42)}.pl.on .tx{background:#4FB329;color:#011E46}.pl.nv .tx{background:#011E46;color:#fff}#c4x{position:absolute;inset:0}</style>
+<div id="root" data-composition-id="stops" data-width="1080" data-height="1350" data-duration="5.4">
+<div id="pg"><div class="hd1" id="h4" data-layout-allow-overlap style="top:176px"><span class="ln" style="font-size:84px"><span id="h4-0">STAY AHEAD</span></span><span class="ln g" style="font-size:84px"><span id="h4-1">OF EVERY STOP.</span></span></div><div class="win"><div id="c4x"><div class="cam" id="c4"><img src="assets/render/D0.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="d1" src="assets/render/D1.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="d2" src="assets/render/D2.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="d3" src="assets/render/D3.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="w4" src="assets/render/D_wr.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:629.132px 393.078px"><img id="v4" src="assets/render/D_iv.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:837.387px 274.019px"><img id="r4" src="assets/render/D_rq.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:849.062px 565.989px"><div class="pl on" id="q1" style="left:637.132px;top:471.078px" data-layout-allow-overflow><i class="st" style="height:34px"></i><i class="dt"></i><div class="c3" style="left:-118px;bottom:38px;transform:translateX(-50%)"><div class="tx" id="q1-t"><div class="hl"></div>Inventory</div></div></div><div class="pl on" id="q2" style="left:787.387px;top:234.019px" data-layout-allow-overflow><i class="st" style="height:74px"></i><i class="dt"></i><div class="c3" style="left:50px;bottom:78px;transform:translateX(-50%)"><div class="tx" id="q2-t"><div class="hl"></div>Balances</div></div></div><div class="pl on" id="q3" style="left:829.062px;top:677.989px" data-layout-allow-overflow><i class="st" style="height:0px"></i><i class="dt"></i><div class="c3" style="left:24px;bottom:4px;transform:translateX(-50%)"><div class="tx" id="q3-t"><div class="hl"></div>Requests</div></div></div></div></div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+const money = (el, to, t, d, dec, pre = "$", post = "") => { const o = { v: 0 }, n = document.querySelector('[data-composition-id="stops"] ' + el); const f = () => { n.textContent = pre + o.v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; }; tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power3.out", onUpdate: f }, t); };
+tl.fromTo("#pg", { transformPerspective: 2400, transformOrigin: "50% 50%", rotationY: 90, scale: .9 }, { rotationY: 0, scale: 1, duration: .62, ease: "back.out(1.3)" }, .26);
+tl.set("#c4", {"x":-414.241,"y":-158.963,"scale":1.45}, 0);
+tl.to("#c4", { ...{"x":-434.311,"y":-171.502,"scale":1.482}, duration: 1.4, ease: "none" }, 0);
+tl.to("#c4", { ...{"x":-179.28,"y":-49.2,"scale":1.18}, duration: 0.85, ease: "power3.inOut" }, 1.4);
+tl.to("#c4", { ...{"x":-205.136,"y":-59.324,"scale":1.206}, duration: 0.8, ease: "none" }, 2.25);
+tl.to("#c4", { ...{"x":0,"y":0,"scale":1}, duration: 1.2, ease: "power3.inOut" }, 3.05);
+tl.to("#c4", { ...{"x":-10.956,"y":-9.042,"scale":1.022}, duration: 1.15, ease: "none" }, 4.25);
+tl.fromTo("#h4-0", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.36);
+tl.fromTo("#h4-1", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.84);
+tl.fromTo("#w4", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 0.48);
+tl.fromTo("#w4", {"x":520,"y":420,"rotation":400,"scale":1.9}, { x: 0, y: 0, rotation: 0, scale: 1, duration: .44, ease: "power3.in" }, 0.48);
+tl.fromTo("#d1", { opacity: 0 }, { opacity: 1, duration: 0.07 }, 0.92);
+tl.to("#w4", { opacity: 0, duration: 0.05 }, 1);
+tl.fromTo("#c4x", { y: 0 }, { y: 7, duration: .05, yoyo: true, repeat: 1, immediateRender: false }, 0.92);
+tl.fromTo("#v4", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 1.93);
+tl.fromTo("#v4", {"x":460,"y":-260,"rotation":-70,"scale":1.7}, { x: 0, y: 0, rotation: 0, scale: 1, duration: .44, ease: "power3.in" }, 1.93);
+tl.fromTo("#d2", { opacity: 0 }, { opacity: 1, duration: 0.07 }, 2.37);
+tl.to("#v4", { opacity: 0, duration: 0.05 }, 2.45);
+tl.fromTo("#c4x", { y: 0 }, { y: 7, duration: .05, yoyo: true, repeat: 1, immediateRender: false }, 2.37);
+tl.fromTo("#r4", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 3.45);
+tl.fromTo("#r4", {"x":420,"y":480,"rotation":80,"scale":1.7}, { x: 0, y: 0, rotation: 0, scale: 1, duration: .44, ease: "power3.in" }, 3.45);
+tl.fromTo("#d3", { opacity: 0 }, { opacity: 1, duration: 0.07 }, 3.89);
+tl.to("#r4", { opacity: 0, duration: 0.05 }, 3.97);
+tl.fromTo("#c4x", { y: 0 }, { y: 7, duration: .05, yoyo: true, repeat: 1, immediateRender: false }, 3.89);
+tl.fromTo("#q1 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 1.06);
+tl.fromTo("#q1 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 1.12);
+tl.fromTo("#q1-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 1.18);
+tl.fromTo("#q2 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 2.51);
+tl.fromTo("#q2 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 2.57);
+tl.fromTo("#q2-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 2.63);
+tl.fromTo("#q3 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 4.03);
+tl.fromTo("#q3 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 4.09);
+tl.fromTo("#q3-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 4.15);
+tl.to("#q1-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.37);
+tl.to("#q1-t .hl", { opacity: 1, duration: .12 }, 4.37);
+tl.to("#q1-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 4.67);
+tl.to("#q1-t .hl", { opacity: 0, duration: .2 }, 4.67);
+tl.to("#q2-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.5);
+tl.to("#q2-t .hl", { opacity: 1, duration: .12 }, 4.5);
+tl.to("#q2-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 4.8);
+tl.to("#q2-t .hl", { opacity: 0, duration: .2 }, 4.8);
+tl.to("#q3-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.63);
+tl.to("#q3-t .hl", { opacity: 1, duration: .12 }, 4.63);
+tl.to("#q3-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 4.93);
+tl.to("#q3-t .hl", { opacity: 0, duration: .2 }, 4.93);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["stops"] = tl;
+})();
+</script>
+</template>

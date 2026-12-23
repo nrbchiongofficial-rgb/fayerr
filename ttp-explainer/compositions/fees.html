@@ -1,0 +1,71 @@
+<template>
+<style>
+@font-face{font-family:'Orbitron TTP';src:url('assets/fonts/orbitron.woff2') format('woff2');font-weight:400 900;font-display:block}
+@font-face{font-family:'Manrope TTP';src:url('assets/fonts/manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Arial TTP';src:url('assets/fonts/arimo-700.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Caveat TTP';src:url('assets/fonts/caveat.woff2') format('woff2');font-weight:700;font-display:block}
+#root{position:absolute;inset:0;width:1080px;height:1350px;overflow:hidden;font-family:'Manrope TTP',sans-serif;color:#011E46}
+#root *{box-sizing:border-box;margin:0;padding:0}
+#pg{position:absolute;inset:0;background:#fff;transform-origin:0 50%;will-change:transform}
+.win{position:absolute;left:84px;top:420px;width:996px;height:822px;overflow:hidden;border-radius:34px 0 0 34px}
+.brk{position:absolute;left:84px;top:420px;width:996px;height:822px;clip-path:inset(-230px 0 0 0 round 0 0 0 34px)}
+.cam{position:absolute;left:0;top:0;width:996px;height:822px;transform-origin:0 0;will-change:transform}
+.ui{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#F6F8F8}
+.fly{position:absolute;inset:0;perspective:1866px;perspective-origin:50% 60%}
+.c3{position:absolute;will-change:transform;transform-style:preserve-3d}
+.k{background:#fff;border-radius:24px;box-shadow:0 1px 2px rgba(1,30,70,.10),0 10px 22px rgba(1,30,70,.14),0 38px 70px -18px rgba(1,30,70,.42)}
+.hl{position:absolute;inset:0;border-radius:inherit;border:5px solid #4FB329;opacity:0;pointer-events:none}
+.hd1{position:absolute;left:92px;top:78px;width:960px;font-family:'Orbitron TTP';font-weight:800;font-feature-settings:'ss01','ss02','salt';line-height:1.09;white-space:nowrap}
+.hd1 .ln{display:block;overflow:hidden;padding:2px 0}.hd1 .ln>span{display:inline-block;will-change:transform}.g{color:#4FB329}
+.rl{position:absolute;left:96px;width:112px;height:9px;background:#4FB329;transform-origin:0 50%}
+.sb{position:absolute;left:96px;font-family:'Arial TTP';font-weight:700;font-size:33px;letter-spacing:-.01em;white-space:nowrap}
+.cur{position:absolute;left:0;top:0;width:66px;height:66px;filter:drop-shadow(0 6px 8px rgba(1,30,70,.45));will-change:transform}
+.rp{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;border:7px solid #4FB329;opacity:0}
+.num{font-family:'Orbitron TTP';font-weight:800;font-variant-numeric:tabular-nums}
+.pl{position:absolute;width:0;height:0}.pl>*{position:absolute}.pl .dt{left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#4FB329;border:4px solid #fff;box-shadow:0 3px 8px rgba(1,30,70,.4)}.pl .st{left:-2px;bottom:8px;width:4px;background:#fff;box-shadow:0 0 5px rgba(1,30,70,.45);transform-origin:50% 100%}.pl .tx{white-space:nowrap;background:#fff;color:#011E46;font-weight:700;font-size:36px;line-height:1;letter-spacing:-.02em;padding:17px 26px 19px;border-radius:18px;box-shadow:0 2px 4px rgba(1,30,70,.15),0 14px 26px -4px rgba(1,30,70,.42)}.pl.on .tx{background:#4FB329;color:#011E46}.pl.nv .tx{background:#011E46;color:#fff}.wv{position:absolute;left:252.556px;top:179.068px;width:160px;height:110px;border-radius:50%;border:7px solid #7FDB56;opacity:0}</style>
+<div id="root" data-composition-id="fees" data-width="1080" data-height="1350" data-duration="4.44">
+<div id="pg"><div class="hd1" id="h5" data-layout-allow-overlap style="top:176px"><span class="ln" style="font-size:84px"><span id="h5-0">PROTECT YOUR</span></span><span class="ln g" style="font-size:84px"><span id="h5-1">PROFIT MARGINS.</span></span></div><div class="win"><div class="cam" id="c5"><img src="assets/render/E0.jpg" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><img id="gr5" src="assets/render/E_gr.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><div class="wv" id="w0"></div><div class="wv" id="w1"></div><div class="wv" id="w2"></div><img id="card5" src="assets/render/E_card.webp" alt="" style="position:absolute;left:0;top:0;width:996px;height:822px;"><div class="pl nv" id="f1" style="left:645.732px;top:455.689px" data-layout-allow-overflow><i class="st" style="height:70px"></i><i class="dt"></i><div class="c3" style="left:10px;bottom:74px;transform:translateX(-50%)"><div class="tx" id="f1-t"><div class="hl"></div>Processing cost</div></div></div><div class="pl on" id="f2" style="left:626.331px;top:557.494px" data-layout-allow-overflow><i class="st" style="height:0px"></i><i class="dt"></i><div class="c3" style="left:-165px;bottom:4px;transform:translateX(-50%)"><div class="tx" id="f2-t"><div class="hl"></div>Your margin</div></div></div></div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+const money = (el, to, t, d, dec, pre = "$", post = "") => { const o = { v: 0 }, n = document.querySelector('[data-composition-id="fees"] ' + el); const f = () => { n.textContent = pre + o.v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; }; tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power3.out", onUpdate: f }, t); };
+tl.fromTo("#pg", { yPercent: 100 }, { yPercent: 0, duration: .6, ease: "expo.out" }, 0);
+tl.set("#c5", {"x":-9.96,"y":0,"scale":1.02}, 0);
+tl.to("#c5", { ...{"x":-28.025,"y":-16.551,"scale":1.34}, duration: 0.85, ease: "power3.inOut" }, 0.24);
+tl.to("#c5", { ...{"x":-39.598,"y":-25.957,"scale":1.369}, duration: 0.33, ease: "none" }, 1.09);
+tl.to("#c5", { ...{"x":-333.739,"y":-238.918,"scale":1.42}, duration: 0.75, ease: "power3.inOut" }, 1.42);
+tl.to("#c5", { ...{"x":-352.038,"y":-253.217,"scale":1.451}, duration: 0.93, ease: "none" }, 2.17);
+tl.to("#c5", { ...{"x":-53.2,"y":-34.2,"scale":1.06}, duration: 1.1, ease: "power3.inOut" }, 3.1);
+tl.fromTo("#h5-0", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.36);
+tl.fromTo("#h5-1", { yPercent: 112, rotation: 2.2, transformOrigin: "0 100%" }, { yPercent: 0, rotation: 0, duration: .55, ease: "expo.out" }, 0.9);
+tl.fromTo("#card5", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 0.62);
+tl.fromTo("#card5", { x: -620, y: -330, rotation: -48, scale: 1.7, transformOrigin: "332.556px 209.068px" }, { x: 0, y: 0, rotation: 0, scale: 1, duration: .56, ease: "power3.out" }, 0.62);
+tl.to("#card5", { y: 16, duration: .1, ease: "power2.in" }, 1.2);
+tl.to("#card5", { y: -30, duration: .28, ease: "back.out(2)" }, 1.42);
+tl.to("#card5", { x: 700, y: -520, rotation: 60, duration: .5, ease: "power3.in" }, 1.74);
+tl.fromTo("#w0", { scale: .3, opacity: .9 }, { scale: 2.1, opacity: 0, duration: .6, ease: "power2.out", immediateRender: false }, 1.3);
+tl.fromTo("#w1", { scale: .3, opacity: .9 }, { scale: 2.1, opacity: 0, duration: .6, ease: "power2.out", immediateRender: false }, 1.42);
+tl.fromTo("#w2", { scale: .3, opacity: .9 }, { scale: 2.1, opacity: 0, duration: .6, ease: "power2.out", immediateRender: false }, 1.54);
+tl.fromTo("#f1 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 1.92);
+tl.fromTo("#f1 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 1.98);
+tl.fromTo("#f1-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 2.04);
+tl.to("#gr5", { y: -58, duration: .3, ease: "back.out(2.2)" }, 1.7);
+tl.to("#gr5", { x: 118, y: 8, rotation: 9, transformOrigin: "645.732px 457.689px", duration: .42, ease: "power2.inOut" }, 2);
+tl.fromTo("#f1", { x: 0, y: -58 }, { x: 118, y: 8, duration: .42, ease: "power2.inOut" }, 2);
+tl.to("#f1-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 2.55);
+tl.to("#f1-t .hl", { opacity: 1, duration: .12 }, 2.55);
+tl.to("#f1-t", { y: 0, scale: 1, duration: .28, ease: "power3.out" }, 3.3);
+tl.to("#f1-t .hl", { opacity: 0, duration: .2 }, 3.3);
+tl.fromTo("#f2 .dt", { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(2.6)" }, 3.4);
+tl.fromTo("#f2 .st", { scaleY: 0 }, { scaleY: 1, duration: .25, ease: "power3.out" }, 3.46);
+tl.fromTo("#f2-t", { scale: 0, rotation: -9, transformOrigin: "50% 120%" }, { scale: 1, rotation: 0, duration: .46, ease: "back.out(1.8)" }, 3.52);
+tl.to("#f2-t", { y: -10, scale: 1.06, duration: .2, ease: "back.out(2)" }, 4.05);
+tl.to("#f2-t .hl", { opacity: 1, duration: .12 }, 4.05);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["fees"] = tl;
+})();
+</script>
+</template>
